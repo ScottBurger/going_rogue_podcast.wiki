@@ -15,3 +15,7 @@ Traditional Roguelikes are turn-based, grid-based, permadeath RPGs, with low-fid
 DOOM was a genre-defining moment. Games that followed soon after were monikered "DOOM-likes". Then Quake and Goldeneye happened. Were these DOOM-likes? DOOM-lites? Over time the genre evolved into the FPS classification we use broadly today. There are still modern DOOM-likes, these days lovingly referred to as "Boomer Shooters". The same evolutionary path is where rogue-games are headed.
 
 1980 Rogue was a genre-defining moment. Popular followers in the genre were NetHack, Angband, ADOM, and TOME. Then Diablo happened. Then Spelunky happened. Now the genre is reeling because it doesn't have the FPS-equivalent namesake. The genre of Roguelikes ran off with FTL, Binding of Isaac, Hades, and others. Boomer Shooters are now Traditional Roguelikes and that's okay.
+
+## Not a Berliner
+
+2008 not only saw Spelunky, but the poorly timed conference of a few people trying to nail down an explicit definition of "roguelike" just as it was about to slip away completely. [The roguelike Berlin conference has detractors even from major members of the community](https://archive.ph/sx9EW). No one who has spent 100 hours playing Dead Cells knows or cares about the Berlin interpretation of roguelike games.
