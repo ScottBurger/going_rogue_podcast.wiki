@@ -38,4 +38,14 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 * top150_bs2 - Same by balance_score2
 * top150_steamdb - You can see where this is going
 * top150_steamdb_ebase - Kudos to you for continuing to read these
-* t25_tradRL_bs2 - Binary flag for games that have "Traditional Roguelike" in their tag dictionary
+* t25_tradRL_bs2 - Binary flag for games that have "Traditional Roguelike" in their tag dictionary sorted by their balace_score2 rating
+* t25_actionRL_bs2 - same idea
+* t25_roguelike_bs2 - 
+* t25_lite_bs2 - 
+* t25_deckRL_bs2 - 
+* t25_rogueVania_bs2 - 
+* top_any - If any of the previous binary flags have been tripped, this one trips
+* pop_leftover - Top 50 games by review volume that weren't included so far in the top_any flag column
+* quality_filter - Games that have at least 4% of rogue-based tags, at least 200 reviews, and at least 80% positive review score
+* owned_flag - If the game is owned by my (Scott's) personal steam account. I use this to identify which games I don't currently own that I should target next to buy
+* selector - If the quality filter is 1, and either the top_any flag is 1 or the pop_leftover flag is 1, then this is a 1 also
