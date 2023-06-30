@@ -1,5 +1,7 @@
 This page describes the dataset that we use to power the [GROGPOD Roguelike Podcast](https://grogpod.zone/).
 
+Currently all apps that have rogue-based tags are included. This includes soundtracks, DLCs, and so forth that are not explicitly games. A future update will address this.
+
 # Data pull archive
 * [2023-06-05](https://docs.google.com/spreadsheets/d/1ijbHzNcpnn3j2s0PG27P3vSdChcw3ECtUqxZsk2mfXI/edit#gid=0)
 * [2022-03-27](https://docs.google.com/spreadsheets/d/1EoS-FdPiDrcmqBZNrJfC-fhk9vwBx0wfSha6VWqJSyo/edit#gid=1361243452)
@@ -8,7 +10,7 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 
 # General data workflow
 * Get list of Rogue-like, Rogue-lite, Action Roguelike, Traditional Roguelike, Roguevania, Roguelike Deckbuilder games from SteamDB
-* Pull tag, review, app details data from Steam
+* Pull tag, review, app details data from Steam (see [Steam Data Science](https://github.com/ScottBurger/steam_data_science) repo)
 * Apply various scoring techniques to the games
 * Games that pass all the scoring techniques get their playtime data scraped from Steam (~200ish)
 * Data pushed to CSV
