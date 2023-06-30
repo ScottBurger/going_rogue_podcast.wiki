@@ -26,4 +26,16 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 * total_tag_votes
 * rogue_score - rogue_tag_votes divided by the total tags applied
 * leading_rogue_tag - True if one of the first 5 tags for the game are one of the roguey tags in our dataset, otherwise False. These would typically include the tags you see on the store page without clicking into the rest of them. "Does the game brand itself as a rogue-type game?"
-* review_rank - 
+* review_rank - What rank (ascending) is this game in terms of total review volume
+* review_rank_pct - What percentile is this game in terms of total review volume
+* score_rank - What rank (ascending) is this game in terms of percent positive reviews
+* score_rank_pct - Percentile version of previous column
+* balance_score1 - (review_rank^2 + score_rank^2)^(1/2)
+* balance_score2 - (review_rank_pct^2 + score_rank_pct^2)^(1/2)
+* steamdb_score - Using the [ranking system that SteamDB uses](https://steamdb.info/blog/steamdb-rating/)
+* steamdb_score_ebase - Alternate version of the SteamDB score using log base e instead of log base 10
+* top150_bs1 - Binary flag if the game is part of the top 150 ranked by balance_score1
+* top150_bs2 - Same by balance_score2
+* top150_steamdb - You can see where this is going
+* top150_steamdb_ebase - Kudos to you for continuing to read these
+* t25_tradRL_bs2 - Binary flag for games that have "Traditional Roguelike" in their tag dictionary
