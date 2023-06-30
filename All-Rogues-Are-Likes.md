@@ -19,3 +19,7 @@ DOOM was a genre-defining moment. Games that followed soon after were monikered 
 ## Not a Berliner
 
 2008 not only saw Spelunky, but the poorly timed conference of a few people trying to nail down an explicit definition of "roguelike" just as it was about to slip away completely. [The roguelike Berlin conference has detractors even from major members of the community](https://archive.ph/sx9EW). No one who has spent 100 hours playing Dead Cells knows or cares about the Berlin interpretation of roguelike games.
+
+## No Data
+
+I don't think there's a good data-driven way to establish what is a rogue-like versus a rogue-lite. Something like 65% of games tagged with one on Steam are tagged with the other, so untangling the two is a difficult task. There's a way to look at what proportion of tags a game has that are "rogue___", and something like the average roguey game has about 15-20%. The bottom quartile has about 4%, with games around there being Deep Rock Galactic and such. Is DRG roguey? In some sense yes, but it's not what you'd immediately think of being in the genre. Should it be excluded entirely? Maybe not. Follow what the data says. The community needs to be more data-driven and inclusive as opposed to "finger in the wind" and exclusive.
