@@ -10,7 +10,7 @@ Currently all apps that have rogue-based tags are included. This includes soundt
 
 # General data workflow
 * Get list of Rogue-like, Rogue-lite, Action Roguelike, Traditional Roguelike, Roguevania, Roguelike Deckbuilder games from SteamDB
-* Pull tag, review, app details data from Steam (see [Steam Data Science](https://github.com/ScottBurger/steam_data_science) repo)
+* Pull tag, review, app details data from Steam ([script details here](https://github.com/ScottBurger/steam_data_science/blob/main/src/grogpod_data.py))
 * Apply various scoring techniques to the games
 * Games that pass all the scoring techniques get their playtime data scraped from Steam (~200ish)
 * Data pushed to CSV
