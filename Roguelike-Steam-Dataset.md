@@ -49,3 +49,5 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 * quality_filter - Games that have at least 4% of rogue-based tags, at least 200 reviews, and at least 80% positive review score
 * owned_flag - If the game is owned by my (Scott's) personal steam account. I use this to identify which games I don't currently own that I should target next to buy
 * selector - If the quality filter is 1, and either the top_any flag is 1 or the pop_leftover flag is 1, then this is a 1 also
+* playtime_reviews - Number of reviews scraped to generate playtimes_dist column
+* playtimes_dist - Playtime percentiles distribution based on scraped review data. 10th, 25th, 50th, 75th, and 90th percentiles of playtime listed
