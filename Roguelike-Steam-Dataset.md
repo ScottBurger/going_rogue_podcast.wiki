@@ -13,3 +13,17 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 * Games that pass all the scoring techniques get their playtime data scraped from Steam (~200ish)
 * Data pushed to CSV
 
+# Column Info
+* Appid - Steam-based unique identifier for a given game
+* Name - App's name
+* Release date - Release date set by the Steam API. This can be changed by the developer later on, but this is when it was actually published to Steam at the time.
+* Positive reviews
+* Negative reviews
+* tag_dict - Python dictionary of the tag data for the game along with the number of votes for that tag
+* Total reviews
+* score_percent - Positive reviews / Total reviews
+* rogue_tag_votes - How many total tag values there are for this game that are like "Roguelike", "Roguelite", "Action Roguelike", "Roguevania", "Roguelike Deckbuilder", "Traditional Roguelike" 
+* total_tag_votes
+* rogue_score - rogue_tag_votes divided by the total tags applied
+* leading_rogue_tag - True if one of the first 5 tags for the game are one of the roguey tags in our dataset, otherwise False. These would typically include the tags you see on the store page without clicking into the rest of them. "Does the game brand itself as a rogue-type game?"
+* review_rank - 
