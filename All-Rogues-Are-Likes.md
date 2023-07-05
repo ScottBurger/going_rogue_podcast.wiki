@@ -23,3 +23,15 @@ DOOM was a genre-defining moment. Games that followed soon after were monikered 
 ## No Data
 
 I don't think there's a good data-driven way to establish what is a rogue-like versus a rogue-lite. Something like 65% of games tagged with one on Steam are tagged with the other, so untangling the two is a difficult task. There's a way to look at what proportion of tags a game has that are "rogue___", and something like the average roguey game has about 15-20%. The bottom quartile has about 4%, with games around there being Deep Rock Galactic and such. Is DRG roguey? In some sense yes, but it's not what you'd immediately think of being in the genre. Should it be excluded entirely? Maybe not. Follow what the data says. The community needs to be more data-driven and inclusive as opposed to "finger in the wind" and exclusive.
+
+## R-pg or R-cade?
+
+These days the roguelike genre tends to split the difference between the traditional roguelike dungeon crawling definition of a "turn-based, grid-based, procedurally generated permadeath RPG" and the -lite definition of "run-based games with some kind of randomized structural element with meta-progression." I feel like the spectrum here is sort of splitting the difference between the classic part of the genre being very RPG-heavy, versus the newer part of the genre being more arcade-y.
+
+Two extreme ends of this are Dungeon Crawl Stone Soup (DCSS) and Vampire Survivors. They couldn't be more different if they tried, but I'm ok with these being in the same genre. Why? Well the first is a roguelike dungeon crawler and the second is a roguelike bullet heaven. Instead of bifurcating these games between a traditionalist "like" and a modernist "lite", it makes more sense to typify their styles by putting the roguelike definition before any other applicable genres. 
+
+I don't think it makes a lot of sense to arbitrarily establish 10-15 bullet points of gameplay mechanics and say "those that adhere perfectly to these are 100% pure unquestionable roguelikes and everything else is a rogue-lite". To me, it makes more sense that the current interpretation of rogue-y games is a huge sack of gameplay mechanics that stick onto already existing genres. FPS games already do this compared to the rest of the first-person and/or shooter genre in general.
+
+## Verbiage
+
+I hate the term rogue-lite. I get the sense that a game feels less deserving of being in the conversation with that moniker. "It's a good game, but it's not a rogue-LIKE." Nonsense. English is a terrible language to begin with, but having two seemingly separate definitions for a thing being almost completely homonyms of each other is a bad idea. Things exist on a spectrum. When we try and bucketize into "either-or" camps, we do a disservice to the interesting and unique complexity of that particular universe. 
