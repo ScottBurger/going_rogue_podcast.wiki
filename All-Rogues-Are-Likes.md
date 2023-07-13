@@ -1,5 +1,5 @@
 ## GROGPOD's Stance on Like-vs-Lite
-All rogues are likes. It's not worth debating if a game is a "lite" vs "like" because the general consensus now is that games with some kind of run-based randomized element are roguelikes. There's a lot of wiggle room with what is and isn't in the candidacy for conversation, with good reason. There's a zillion roguelike games out in the ecosystem now compared to 2008, many of which are trying to ride the popularity wave for marketing purposes.
+All rogues are likes. It's not worth debating if a game is a "lite" vs "like" because the general consensus now is that games with some kind of run-based randomized element [are roguelikes](https://youtu.be/atHnu2fKtZA?t=96). There's a lot of wiggle room with what is and isn't in the candidacy for conversation, with good reason. There's a zillion roguelike games out in the ecosystem now compared to 2008, many of which are trying to ride the popularity wave for marketing purposes.
 
 It's my belief that the games that dominate the conversation are the ones that drive the definition. There's a strong historical precedent for what makes a roguelike game and that's important too. Much in the same footsteps as Demon's Souls or DOOM, when a game comes out that is so unique and genre-defining, there's a huge wake leftover. We are very much still riding that wave and churn.
 
