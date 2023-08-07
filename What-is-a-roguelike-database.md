@@ -11,6 +11,9 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 ## 2020
 * [GridSageGames - What is a traditional roguelike?](https://www.gridsagegames.com/blog/2020/02/traditional-roguelike/)
 
+## 2019
+[Game Maker's Toolkit - Roguelikes, Persistency, and Progression](https://www.youtube.com/watch?v=G9FB5R4wVno)
+
 ## 2018
 * [OlexaYT - WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4)
 
