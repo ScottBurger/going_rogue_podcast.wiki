@@ -38,6 +38,12 @@ Two extreme ends of this are Dungeon Crawl Stone Soup (DCSS) and Vampire Survivo
 
 I don't think it makes a lot of sense to arbitrarily establish 10-15 bullet points of gameplay mechanics and say "those that adhere perfectly to these are 100% pure unquestionable roguelikes and everything else is a rogue-lite". To me, it makes more sense that the current interpretation of rogue-y games is a huge sack of gameplay mechanics that stick onto already existing genres. FPS games already do this compared to the rest of the first-person and/or shooter genre in general.
 
+## Metaprogression Axes
+Axis one: do you unlock stuff that benefits your individual character's power for the next run? Examples: Hades' darkness mirror, Dead Cells' health + potion upgrades.
+
+Axis two: do you unlock stuff that then passively exists within the game, but is up to you to find and make use of? Examples: Enter the Gungeon items being available to pick up after unlocking, but not granted to you at the start. Binding of Isaac items unlocked for later runs.
+
+
 ## Verbiage
 
 I hate the term rogue-lite. I get the sense that a game feels less deserving of being in the conversation with that moniker. "It's a good game, but it's not a rogue-LIKE." Nonsense. English is a terrible language to begin with, but having two seemingly separate definitions for a thing being almost completely homonyms of each other is a bad idea. Things exist on a spectrum. When we try and bucketize into "either-or" camps, we do a disservice to the interesting and unique complexity of that particular universe. 
