@@ -8,3 +8,4 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [Masahiro Sakurai - Is your game appealing enough to start over?](https://www.youtube.com/watch?v=atHnu2fKtZA&t=96s)
 * [Santiago Zapta - On the Historical Origin of the “Roguelike” Term](https://blog.slashie.net/on-the-historical-origin-of-the-roguelike-term/)
 * [GridSageGames - What is a traditional roguelike?](https://www.gridsagegames.com/blog/2020/02/traditional-roguelike/)
+* [Hard Drive - Roguelike purist hopes someone will make a roguelike someday](https://hard-drive.net/hd/video-games/roguelike-genre-purist-hopes-someone-will-develop-a-roguelike-someday/)
