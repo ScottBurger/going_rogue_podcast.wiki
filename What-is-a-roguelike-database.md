@@ -13,6 +13,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2019
 * [Game Maker's Toolkit - Roguelikes, Persistency, and Progression](https://www.youtube.com/watch?v=G9FB5R4wVno)
+* [Design Doc - The Evolution of Roguelike Design - How Rogue led to FTL, Spelunky, and So Many More](https://www.youtube.com/watch?v=uM588ci-sMQ)
 
 ## 2018
 * [OlexaYT - WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4)
