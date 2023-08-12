@@ -25,6 +25,10 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 ## 2013
 * [Darren Grey - Screw the Berlin Interpretation!](https://archive.ph/sx9EW)
 
+## 2012
+
+* [Roguelike Radio - Elitism](http://www.roguelikeradio.com/2012/07/episode-42-elitism.html)
+
 ## 2008
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
 
