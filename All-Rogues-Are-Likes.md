@@ -47,3 +47,9 @@ Axis two: do you unlock stuff that then passively exists within the game, but is
 ## Verbiage
 
 I hate the term rogue-lite. I get the sense that a game feels less deserving of being in the conversation with that moniker. "It's a good game, but it's not a rogue-LIKE." Nonsense. English is a terrible language to begin with, but having two seemingly separate definitions for a thing being almost completely homonyms of each other is a bad idea. Things exist on a spectrum. When we try and bucketize into "either-or" camps, we do a disservice to the interesting and unique complexity of that particular universe. 
+
+## Diet-Rogue
+
+"Like diet soda, but they're diet roguelikes instead". I hate this take also. This gives the sense that games like Spelunky or Binding of Isaac are somehow missing features or otherwise not as complete an experience as something like NetHack or DCSS. If anything, I'd argue the opposite. A lot of traditional roguelikes have been in development for so long, that new features added are only for the existing, dwindling community base. As a result, you get things like in CDDA where there are five different gun magazine types where each one only works with a specific weapon. Is that more 'fully featured' than approachable user interfaces? Traditional roguelikes seem to have a mentality of "yes, less is more, but also more is more." 
+
+A game like Spelunky is very much like a Coca-Cola classic. It does what it says on the tin and doesn't need to do anything more. Scope creep is a dangerous thing. Games with 25 years of feature additions are more of "Coke, but with five crazy straws, six gummy bears, carbonation that bubbles downwards, and has to be mixed from raw ingredients first before enjoying."
