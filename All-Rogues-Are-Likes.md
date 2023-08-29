@@ -1,5 +1,5 @@
 ## GROGPOD's Stance on Like-vs-Lite
-For the purposes of the [GROGPOD Roguelike Podcast](https://grogpod.zone), all rogues are "-likes".
+For the purposes of the [GROGPOD Roguelike Podcast](https://grogpod.zone), _**all rogues are "-likes"**_.
 
 Humans like to categorize things and especially like to get overly-specific on things they enjoy. Sometimes we do need verbiage to distinguish between a toaster and a fighter jet, but at a certain point, definitions become hostages of their parent languages.
 
