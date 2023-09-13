@@ -17,11 +17,12 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2018
 * [OlexaYT - WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4)
+* [RPG Codex - Roguelike Taxonomy Flowchart meme](https://rpgcodex.net/forums/threads/the-codex-of-roguelikes.71097/page-64#post-5723468)
 
 ## 2017
 * [Santiago Zapata - What is a Roguelike? Live presentation at Roguelike Celebration](https://www.youtube.com/watch?v=wwc7pZqs9UA)
 * [Santiago Zapata - On the Historical Origin of the “Roguelike” Term](https://blog.slashie.net/on-the-historical-origin-of-the-roguelike-term/)
-* [RPG Codex - Roguelike Taxonomy Flowchart meme](https://rpgcodex.net/forums/threads/the-codex-of-roguelikes.71097/page-64#post-5723468)
+
 
 ## 2013
 * [Darren Grey - Screw the Berlin Interpretation!](https://archive.ph/sx9EW)
