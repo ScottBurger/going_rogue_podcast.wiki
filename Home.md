@@ -4,6 +4,8 @@ Popular modern roguelikes: https://steamdb.info/tag/1716/
 
 Popular classic / traditional roguelikes: http://roguebasin.com/index.php/Major_roguelikes
 
+Rogues on Itch: https://itch.io/games/tag-roguelike
+
 
 # Subreddits for General Rogue Discussions
 * /r/roguelikes - Classical / traditional roguelike discussion (tile-based, turn-based, permadeath RPGs)
@@ -11,8 +13,8 @@ Popular classic / traditional roguelikes: http://roguebasin.com/index.php/Major_
 * /r/roguelites - Discussions on more action-oriented rogue games
 
 # Roguelike Podcasts
-* [Eggplant: The Secret Lives of Games](https://eggplant.show/) - Active podcast on game development, sometimes covering roguelikes.
 * [Going Rogue Gaming Podcast (GROGPOD)](http://grogpod.zone) - Active podcast on roguelikes of all types with comparative rankings.
+* [Eggplant: The Secret Lives of Games](https://eggplant.show/) - Active podcast on game development, sometimes covering roguelikes.
 * [Roguelike Radio](http://www.roguelikeradio.com/) - Retired(?) podcast on classical / traditional roguelikes and related discussion topics with roguelike game developers.
 * [Ascension Run](https://ascensionrun.podbean.com/) - Retired(?) podcast on classical / traditional roguelikes.
 
@@ -125,11 +127,3 @@ Popular classic / traditional roguelikes: http://roguebasin.com/index.php/Major_
 
 
 
-### Content Aggregation
-* Top upvoted post from each roguelike subreddit
-* 1 steam news item per rogue per month
-* 1 youtube video per rogue per month
-* weekly roguelike specific game discussion - select from top 200ish games?
-* weekly "if you like X you would like Y" discussion
-
-The idea here being that there's a lot of diverse content out there for a very diverse set of games. The more games in an appid list, the broader the content aggregation pipeline to here.
