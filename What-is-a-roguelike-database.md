@@ -3,7 +3,7 @@
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
 ## 2023
-* [Digital Antiquarian - A brief history of 1980 Rogue](https://www.filfre.net/2023/07/going-rogue/)
+* [DFuxa - Roguelikes, Roguelites, & Other Questions Answered About The Genre](https://steamcommunity.com/sharedfiles/filedetails/?id=2930083145)
 * [Masahiro Sakurai - Is your game appealing enough to start over?](https://www.youtube.com/watch?v=atHnu2fKtZA)
 
 ## 2021
