@@ -7,4 +7,4 @@ It's important to note that [what defines a "rogue-like" game has evolved over t
 
 For the podcast, it's "close enough" for Cogmind and Hades to be in the same genre. It's not really worth the effort for us to only focus on "-like" or "-lite" games exclusively, as there's a broad gradient between the two. We aim to be linguistically inclusive, as strict labels and categorization of things can get needlessly territorial. Perhaps someone who is a fan of Dead Cells will stumble upon Infra Arcana and be in love with that type of game? Maybe someone who has only played NetHack for 30 years plays and enjoys Spelunky for the first time? These are hopes and dreams of the podcast, and labels do nothing but keep that dream from happening.
 
-Stay tuned for our upcoming podcast deep dive episode on the definitions of what a "rogue-like" game is. 
+[See our deep-dive episode on the topic here.](http://grogpod.zone/2023-10-11-what-is-a-roguelike/)
