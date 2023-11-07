@@ -3,6 +3,7 @@
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
 ## 2023
+* [GROGPOD Roguelike Podcast - What Is A Roguelike?](https://grogpod.zone/2023-10-11-what-is-a-roguelike/)
 * [DFuxa - Roguelikes, Roguelites, & Other Questions Answered About The Genre](https://steamcommunity.com/sharedfiles/filedetails/?id=2930083145)
 * [Masahiro Sakurai - Is your game appealing enough to start over?](https://www.youtube.com/watch?v=atHnu2fKtZA)
 
