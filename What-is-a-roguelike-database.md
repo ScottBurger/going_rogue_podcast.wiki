@@ -38,7 +38,38 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2008
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
+* [Temple of the Roguelike - Roguelikeness Factors](https://blog.roguetemple.com/roguelike-definition/roguelikeness-factors/)
 
+## 2005
+* [Roguebasin - DiabloRL](https://www.roguebasin.com/index.php/DiabloRL)
+
+## 2004
+* [Fulgur14 - HyperRogue FAQ](https://www.roguetemple.com/z/hyper/faq.php)
+
+## 2003
+* [Jeff Lait - About POWDER](http://www.zincland.com/powder/index.php?pagename=about)
+
+## 2002
+* [Dungeondweller - Roguelike Definition](https://web.archive.org/web/20020606195957/http://www.roguelikedevelopment.org/)
+
+
+## 2000
+* [Thomas Biskup - Ancient Domains of Mystery](https://web.archive.org/web/20000229085636/http://www.adom.de/adom/roguelike.php3)
+
+## 1999
+* [Balrog - What is a Roguelike game?](https://web.archive.org/web/19991103040910/http://www.mo.himolde.no/~knan/roguelike/what.htm)
+
+## 1998
+* [Usenet - Roguelike FAQ updates](https://groups.google.com/g/rec.games.roguelike.misc/c/yxXOiqEZfpU/m/yotQ03bc4zsJ)
+
+## 1993
+* [Usenet - Roguelike FAQ](https://groups.google.com/g/rec.games.roguelike.misc/c/Ecff2YvuWXE/m/rpy1mpVQkDoJ)
+
+## 1989
+* [Usenet - Discussions on Ularn](https://groups.google.com/g/rec.games.rogue/c/BOaMw9tPuDs/m/MS86TWFRsE4J?pli=1)
+
+## 1987
+* [NetHack Guidebook, Section 2](https://roguetemple.com/z/nethack.txt)
 
 
 
