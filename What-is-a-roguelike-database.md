@@ -47,6 +47,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [Roguebasin - DiabloRL](https://www.roguebasin.com/index.php/DiabloRL)
 
 ## 2004
+* [UseNet - What is the definition of "roguelike"?](https://groups.google.com/g/rec.games.roguelike.development/c/trdIfYPijAU/m/mnKZbJJF9rUJ)
 * [Fulgur14 - HyperRogue FAQ](https://www.roguetemple.com/z/hyper/faq.php)
 
 ## 2003
@@ -67,6 +68,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 1993
 * [Usenet - Roguelike FAQ](https://groups.google.com/g/rec.games.roguelike.misc/c/Ecff2YvuWXE/m/rpy1mpVQkDoJ)
+* [Usenet - Early uses of roguelike](https://roguebasin.com/index.php/Early_Uses)
 
 ## 1989
 * [Usenet - Discussions on Ularn](https://groups.google.com/g/rec.games.rogue/c/BOaMw9tPuDs/m/MS86TWFRsE4J?pli=1)
