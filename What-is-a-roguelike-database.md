@@ -34,6 +34,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2013
 * [Darren Grey - Screw the Berlin Interpretation!](https://archive.ph/sx9EW)
+* [Spelunky Wiki - Roguelike](https://spelunky.fandom.com/wiki/Roguelike?oldid=11644)
 
 ## 2012
 
