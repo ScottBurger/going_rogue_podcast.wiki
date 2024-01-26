@@ -45,6 +45,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
 * [Temple of the Roguelike - Roguelikeness Factors](https://blog.roguetemple.com/roguelike-definition/roguelikeness-factors/)
 
+## 2006
 * [Petri Kuittinen - Introduction to Roguelike Games](http://web.archive.org/web/20060112142029/http://users.tkk.fi/~eye/roguelike/intro.html#definition)
 
 ## 2005
