@@ -2,6 +2,9 @@
 
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
+## 2024
+* [ZenoRogue - Is it roguelike: The Game](https://zenorogue.github.io/isitrl/)
+
 ## 2023
 * [GROGPOD Roguelike Podcast - What Is A Roguelike?](https://grogpod.zone/2023-10-11-what-is-a-roguelike/)
 * [DFuxa - Roguelikes, Roguelites, & Other Questions Answered About The Genre](https://steamcommunity.com/sharedfiles/filedetails/?id=2930083145)
@@ -22,6 +25,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 ## 2019
 * [Game Maker's Toolkit - Roguelikes, Persistency, and Progression](https://www.youtube.com/watch?v=G9FB5R4wVno)
 * [Design Doc - The Evolution of Roguelike Design - How Rogue led to FTL, Spelunky, and So Many More](https://www.youtube.com/watch?v=uM588ci-sMQ)
+* [Eggplant gamedev podcast - Taking Back Roguelikes with Raigan Burns](https://eggplant.show/11-taking-back-roguelikes-with-raigan-burns)
 
 ## 2018
 * [OlexaYT - WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4)
@@ -32,6 +36,8 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [RoguelikeCelebration - Santiago Zapata: On the Historical Origin of the “Roguelike” Term](https://blog.slashie.net/on-the-historical-origin-of-the-roguelike-term/)
 * [Total Biscuit - I will now talk about rogue-lites for 50 minutes](https://youtu.be/-cu5RkWoW2M)
 
+## 2016
+* [Fulgur14 - HyperRogue FAQ](https://www.roguetemple.com/z/hyper/faq.php)
 
 ## 2013
 * [Darren Grey - Screw the Berlin Interpretation!](https://archive.ph/sx9EW)
@@ -53,7 +59,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2004
 * [UseNet - What is the definition of "roguelike"?](https://groups.google.com/g/rec.games.roguelike.development/c/trdIfYPijAU/m/mnKZbJJF9rUJ)
-* [Fulgur14 - HyperRogue FAQ](https://www.roguetemple.com/z/hyper/faq.php)
+
 
 ## 2003
 * [Jeff Lait - About POWDER](http://www.zincland.com/powder/index.php?pagename=about)
