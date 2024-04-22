@@ -3,6 +3,7 @@
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
 ## 2024
+* [VDGMS - Roguelikes vs Metroidvanias](https://www.youtube.com/watch?v=nXCFdqRsszA)
 * [ZenoRogue - Is it roguelike: The Game](https://zenorogue.github.io/isitrl/)
 
 ## 2023
