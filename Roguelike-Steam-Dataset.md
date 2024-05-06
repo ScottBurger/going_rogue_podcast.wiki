@@ -3,9 +3,10 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 Currently all apps that have rogue-based tags are included. This includes soundtracks, DLCs, and so forth that are not explicitly games. A future update will address this.
 
 # Data pull archive
+* [2024-04-01](https://docs.google.com/spreadsheets/d/1QjgE17oxtzJp1h1wGEDTgNS5vk4XZR_IxfOgVjPgEJI/edit?usp=sharing)
 * [2024-01-01](https://docs.google.com/spreadsheets/d/14rAIi5VsSMvYBmjqNMZmiYBoYg-_un7hWAiSy_ckTY8/edit?usp=sharing)
 * [2023-10-05](https://docs.google.com/spreadsheets/d/176F-n2ijrX-rM13xzW7ILWwhx_Shg0rxbtgzFyjEx9Q/edit?usp=sharing)
-* [2023-06-05](https://docs.google.com/spreadsheets/d/1ijbHzNcpnn3j2s0PG27P3vSdChcw3ECtUqxZsk2mfXI/edit#gid=0)
+* [2023-06-05](https://docs.google.com/spreadsheets/d/1ijbHzNcpnn3j2s0PG27P3vSdChcw3ECtUqxZsk2mfXI/edit?usp=sharing)
 * [2022-03-27](https://docs.google.com/spreadsheets/d/1EoS-FdPiDrcmqBZNrJfC-fhk9vwBx0wfSha6VWqJSyo/edit#gid=1361243452)
 * [2022-12-18](https://docs.google.com/spreadsheets/d/1VcSLsMJ2gneHKwbW-rZCMxZ-G43azwkxxM65Cr_z5_4/edit#gid=1340444780)
 
