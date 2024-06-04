@@ -19,6 +19,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [Hard Drive - Roguelike purist hopes someone will make a roguelike someday](https://hard-drive.net/hd/video-games/roguelike-genre-purist-hopes-someone-will-develop-a-roguelike-someday/)
 
 ## 2020
+* [Ars Technica - ASCII art + permadeath: The history of roguelike games](https://arstechnica.com/gaming/2020/03/ascii-art-permadeath-the-history-of-roguelike-games/)
 * [GridSageGames - What is a traditional roguelike?](https://www.gridsagegames.com/blog/2020/02/traditional-roguelike/)
 * [RoguelikeCelebration - Darren Grey: What is a *Rogue* Like?](https://www.youtube.com/watch?v=C2sm-z7Ag4U)
 * [GoldenKroneHotel - The Roguelike War Is Over](https://www.goldenkronehotel.com/wp/2020/01/15/the-roguelike-war-is-over/)
