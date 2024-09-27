@@ -5,6 +5,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 ## 2024
 * [VDGMS - Roguelikes vs Metroidvanias](https://www.youtube.com/watch?v=nXCFdqRsszA)
 * [ZenoRogue - Is it roguelike: The Game](https://zenorogue.github.io/isitrl/)
+* [James Cartlidge, Marc Dolgin, Christine Tomlinson - The Rise of the Roguelite](https://www.youtube.com/watch?v=ujKlmvfpNMo)
 
 ## 2023
 * [GROGPOD Roguelike Podcast - What Is A Roguelike?](https://grogpod.zone/2023-10-11-what-is-a-roguelike/)
