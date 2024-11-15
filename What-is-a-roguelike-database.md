@@ -51,6 +51,9 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [Roguelike Radio - Elitism](http://www.roguelikeradio.com/2012/07/episode-42-elitism.html)
 * [CRPG Addict - Beneath Apple Manor](https://crpgaddict.blogspot.com/2012/12/game-79-beneath-apple-manor-1978.html)
 
+## 2011
+* [CRPG Addict - The Earliest CRPGs](https://crpgaddict.blogspot.com/2011/12/earliest-cprgs.html)
+
 ## 2008
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
 * [Temple of the Roguelike - Roguelikeness Factors](https://blog.roguetemple.com/roguelike-definition/roguelikeness-factors/)
