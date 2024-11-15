@@ -49,6 +49,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 ## 2012
 
 * [Roguelike Radio - Elitism](http://www.roguelikeradio.com/2012/07/episode-42-elitism.html)
+* [CRPG Addict - Beneath Apple Manor](https://crpgaddict.blogspot.com/2012/12/game-79-beneath-apple-manor-1978.html)
 
 ## 2008
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
@@ -59,6 +60,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2005
 * [Roguebasin - DiabloRL](https://www.roguebasin.com/index.php/DiabloRL)
+
 
 ## 2004
 * [UseNet - What is the definition of "roguelike"?](https://groups.google.com/g/rec.games.roguelike.development/c/trdIfYPijAU/m/mnKZbJJF9rUJ)
