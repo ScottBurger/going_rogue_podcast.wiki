@@ -95,7 +95,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 * [Usenet - Discussions on Ularn](https://groups.google.com/g/rec.games.rogue/c/BOaMw9tPuDs/m/MS86TWFRsE4J?pli=1)
 
 ## 1987
-* [NetHack Guidebook, Section 2](https://roguetemple.com/z/nethack.txt)
+* [NetHack Guidebook, Section 2 - What is going on here?](https://roguetemple.com/z/nethack.txt)
 
 
 
