@@ -3,7 +3,7 @@ This page describes the dataset that we use to power the [GROGPOD Roguelike Podc
 Currently all apps that have rogue-based tags are included. This includes soundtracks, DLCs, and so forth that are not explicitly games. A future update will address this.
 
 # Data pull archive
-* [2025-01-05](https://docs.google.com/spreadsheets/d/1aF_DnoVI7zruMOCgyYZFAPp9eBTXl8vDaHyuNt2v6gs/edit?usp=sharing)
+* [2025-01-05](https://docs.google.com/spreadsheets/d/1aF_DnoVI7zruMOCgyYZFAPp9eBTXl8vDaHyuNt2v6gs/edit?usp=sharing) <-- adding games tagged both "Procedural Generation" and "Permadeath"
 * [2024-10-16](https://docs.google.com/spreadsheets/d/1w1ACgpjSAHpi59x7eu8HJsINvjLoYojc_ov3Iet7HQ4/edit?usp=sharing)
 * [2024-04-01](https://docs.google.com/spreadsheets/d/1QjgE17oxtzJp1h1wGEDTgNS5vk4XZR_IxfOgVjPgEJI/edit?usp=sharing)
 * [2024-01-01](https://docs.google.com/spreadsheets/d/14rAIi5VsSMvYBmjqNMZmiYBoYg-_un7hWAiSy_ckTY8/edit?usp=sharing)
