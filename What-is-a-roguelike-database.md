@@ -56,6 +56,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 ## 2011
 * [CRPG Addict - The Earliest CRPGs](https://crpgaddict.blogspot.com/2011/12/earliest-cprgs.html)
+* [gamedeveloper.com - Analysis: The Eight Rules Of Roguelike Design](https://www.gamedeveloper.com/game-platforms/analysis-the-eight-rules-of-roguelike-design)
 
 ## 2008
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
