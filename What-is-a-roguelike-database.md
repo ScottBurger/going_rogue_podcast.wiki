@@ -2,6 +2,9 @@
 
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
+## 2025
+* [dopey - You Should Play Traditional Roguelikes NOW!](https://www.youtube.com/watch?v=9wB0Bi-V3PY)
+
 ## 2024
 * [VDGMS - Roguelikes vs Metroidvanias](https://www.youtube.com/watch?v=nXCFdqRsszA)
 * [ZenoRogue - Is it roguelike: The Game](https://zenorogue.github.io/isitrl/)
