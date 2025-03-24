@@ -6,6 +6,8 @@ Ones that play well with minimal config:
 
 * __Armoured Commander II__ - Native support even with gamepad icons, really good to play on here. 
 
+* __Caves of Qud__ - Best in class gamepad support for a traditional roguelike
+
 * __Desktop Dungeons / Rewind__ - This one plays pretty well, very visible and the control scheme makes sense after some very light tinkering.
 
 * __Dungeons of Dredmor__ - Works very well
@@ -23,6 +25,8 @@ Ones that play well with minimal config:
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
 * __Rift Wizard__ - Works great once you set it to boot into windowed mode and requires the use of proton experimental.
+
+* __Tangledeep__ - Native gamepad support
 
 * __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
 
