@@ -1,0 +1,29 @@
+I've tested a lot on my steam deck. Some have reasonably good support out of the box, and others you can get going very quickly by just using the "WASD Keyboard + Mouse" option and customizing from there. Some games have very good community gamepad layouts already designed as well.
+
+Ones that play well with minimal config:
+
+* __868-Hack__ - Works great
+
+* __Armoured Commander II__ - Native support even with gamepad icons, really good to play on here. 
+
+* __Desktop Dungeons / Rewind__ - This one plays pretty well, very visible and the control scheme makes sense after some very light tinkering.
+
+* __Dungeons of Dredmor__ - Works very well
+
+* __Dwarf Fortress__ - I'm amazed this works even remotely. The aspect of a zoom in/out button is 100% needed, but once those are mapped to your favorite controls (I used L4, R4) it's great.
+
+* __HyperRogue__ - Works great, just use trackpad mouse and trigger for mouse click.
+
+* __Mainframe Defenders__ - Works great
+
+* __One Way Heroics__ - The music here is missing by default, but can be tinkered to get working. Even on mute it plays pretty well out of the box.
+
+* __Path of Achra__ - Works great
+
+* __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
+
+* __Rift Wizard__ - Works great once you set it to boot into windowed mode and requires the use of proton experimental.
+
+* __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
+
+* __WazHack__ - Works great
