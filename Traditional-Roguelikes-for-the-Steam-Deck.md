@@ -18,6 +18,8 @@ Ones that play well with minimal config:
 
 * __Mainframe Defenders__ - Works great
 
+* __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. 
+
 * __One Way Heroics__ - The music here is missing by default, but can be tinkered to get working. Even on mute it plays pretty well out of the box.
 
 * __Path of Achra__ - Works great
