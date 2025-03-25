@@ -9,6 +9,8 @@ I've tested a lot on my steam deck. Some have reasonably good support out of the
 
 * __Jupiter Hell__ - Really good implementation
 
+* __Shattered Pixel Dungeon__
+
 * __Shiren the Wanderer: The Mystery of Serpentcoil Island__
 
 * __Tangledeep__ - Native gamepad support
