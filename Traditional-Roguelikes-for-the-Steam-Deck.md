@@ -1,4 +1,4 @@
-I've tested a lot on my steam deck. Some have reasonably good support out of the box, and others you can get going very quickly by just using the "WASD Keyboard + Mouse" option and customizing from there. Some games have very good community gamepad layouts already designed as well.
+I've tested a lot of traditional roguelikes on my steam deck [for the podcast](https://grogpod.zone). Some have reasonably good support out of the box, and others you can get going very quickly by just using the "WASD Keyboard + Mouse" option and customizing from there. Some games have very good community gamepad layouts already designed as well.
 
 # Best In Class
 * __Armoured Commander II__ - Native support even with gamepad icons, really good to play on here. 
