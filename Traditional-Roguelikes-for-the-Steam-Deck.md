@@ -24,6 +24,8 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 * __Dungeonmans__ - Works very well
 
+* __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
+
 * __Dungeons of Dredmor__ - Works very well
 
 * __Dwarf Fortress__ - I'm amazed this works even remotely. The aspect of a zoom in/out button is 100% needed, but once those are mapped to your favorite controls (I used L4, R4) it's great.
