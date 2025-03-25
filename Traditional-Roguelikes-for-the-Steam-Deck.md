@@ -3,7 +3,7 @@ I've tested a lot on my steam deck. Some have reasonably good support out of the
 # Best In Class
 * __Armoured Commander II__ - Native support even with gamepad icons, really good to play on here. 
 
-* __Caves of Qud__ - Best in class gamepad support for a traditional roguelike
+* __Caves of Qud__ - Best in class gamepad support for a traditional roguelike. Just a phenomenal amount of effort and polish makes this better to play with a gamepad than K+M in my opinion.
 
 * __Golden Krone Hotel__ - Native gamepad support
 
