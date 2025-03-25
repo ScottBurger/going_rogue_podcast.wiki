@@ -1,14 +1,18 @@
 I've tested a lot on my steam deck. Some have reasonably good support out of the box, and others you can get going very quickly by just using the "WASD Keyboard + Mouse" option and customizing from there. Some games have very good community gamepad layouts already designed as well.
 
-Ones that play well with minimal config:
-
-* __868-Hack__ - Works great
-
+# Best In Class
 * __Armoured Commander II__ - Native support even with gamepad icons, really good to play on here. 
 
 * __Caves of Qud__ - Best in class gamepad support for a traditional roguelike
 
+* __Jupiter Hell__ - Really solid gameplay
+
+# WASD with Mouse Trackpad
+* __868-Hack__ - Works great
+
 * __Desktop Dungeons / Rewind__ - This one plays pretty well, very visible and the control scheme makes sense after some very light tinkering.
+
+* __Dungeonmans__ - Works very well
 
 * __Dungeons of Dredmor__ - Works very well
 
@@ -24,12 +28,20 @@ Ones that play well with minimal config:
 
 * __Path of Achra__ - Works great
 
-* __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
-
 * __Rift Wizard__ - Works great once you set it to boot into windowed mode and requires the use of proton experimental.
+
+* __Rogue-FP__ - Works great
+
+* __Rogue Fable III__ - Works well
 
 * __Tangledeep__ - Native gamepad support
 
 * __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
 
 * __WazHack__ - Works great
+
+
+# Needs Some Effort
+* __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
+
+* __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
