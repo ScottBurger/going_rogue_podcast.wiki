@@ -5,7 +5,13 @@ I've tested a lot on my steam deck. Some have reasonably good support out of the
 
 * __Caves of Qud__ - Best in class gamepad support for a traditional roguelike
 
-* __Jupiter Hell__ - Really solid gameplay
+* __Golden Krone Hotel__ - Native gamepad support
+
+* __Jupiter Hell__ - Really good implementation
+
+* __Tangledeep__ - Native gamepad support
+
+*__Terminus: Zombie Survivors__ - Solid work here
 
 # WASD with Mouse Trackpad
 * __868-Hack__ - Works great
@@ -33,8 +39,6 @@ I've tested a lot on my steam deck. Some have reasonably good support out of the
 * __Rogue-FP__ - Works great
 
 * __Rogue Fable III__ - Works well
-
-* __Tangledeep__ - Native gamepad support
 
 * __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
 
