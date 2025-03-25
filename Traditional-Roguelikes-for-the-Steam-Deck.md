@@ -9,9 +9,11 @@ I've tested a lot on my steam deck. Some have reasonably good support out of the
 
 * __Jupiter Hell__ - Really good implementation
 
+* __Shiren the Wanderer: The Mystery of Serpentcoil Island__
+
 * __Tangledeep__ - Native gamepad support
 
-*__Terminus: Zombie Survivors__ - Solid work here
+* __Terminus: Zombie Survivors__ - Solid work here
 
 # WASD with Mouse Trackpad
 * __868-Hack__ - Works great
