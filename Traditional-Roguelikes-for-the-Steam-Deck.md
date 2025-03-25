@@ -24,8 +24,6 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 * __Dungeonmans__ - Works very well
 
-* __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
-
 * __Dungeons of Dredmor__ - Works very well
 
 * __Dwarf Fortress__ - I'm amazed this works even remotely. The aspect of a zoom in/out button is 100% needed, but once those are mapped to your favorite controls (I used L4, R4) it's great.
@@ -52,6 +50,10 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 
 # Needs Some Effort
+* __Cogmind__ - What I would give for this to have Qud level support. Playable, but need some fiddling with either the font sizing, or mapping a zoom button. Terminal hacking via the on-screen keypad is cumbersome, but manageable.
+
 * __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
+
+* __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
