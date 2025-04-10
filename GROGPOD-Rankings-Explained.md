@@ -14,3 +14,13 @@ Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation.
 
 Not every game can, or should, be a 10/10 in our eyes for the most part. It's not like a checklist of "has a tutorial, so there's one point - has controller support, another point...". There are quite literally genre-defining games that are titanic hegemons in which other games truly do exist in their shadow. Which games those are depends on your own personal tastes. But it's that kind of idea that pushes us into 10/10 territory.
 
+## Games and Identity
+
+Look, we get that people are big fans of certain games. Sometimes to the extent that people are streamers of that game exclusively. You have a game, you have a brand, and they are intertwined. A lowly podcast with tens of subscribers saying "eh this game wasn't for me" is not the same as us saying "lol your game is bad and you too should feel bad for enjoying it". That's why we always say:
+
+1. It's okay to like or not like a game
+2. All devs go to heaven
+
+Gamedev is hard work. A lot harder than any of our day jobs here on the pod. Especially for solo devs whose entire bank account is predicated on this 10 year weird passion project of theirs. So while a game might not jive with us for whatever reason, there's always respect to the hard work devs put in behind it. You'd really have to go out of your way to be injecting shitty microtransactions or predatory gameplay behavior into your game for us to have the opinion that you should feel bad for playing or developing that kind of game.
+
+An important point to note is that a lot of the games we cover do have a nonzero price point as well. That matters in terms of consumer critique. If I'm paying for something, I should have some right to express my opinion on it, even if it is some niche $10 indie game that 20 people have every played total. 
