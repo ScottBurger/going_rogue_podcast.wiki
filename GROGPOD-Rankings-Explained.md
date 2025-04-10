@@ -33,4 +33,6 @@ An accidentally useful feature of ranking the games gives us a way to see how ov
 
 ![](https://i.redd.it/a472kpihb99e1.png)
 
+Are they the highest rated games on our list? Not always, in fact maybe never due to the algorithm. But it's one way we can find some fun in the heap of 10,000+ roguelike games out there. Even if we rate it a 7.5/10.
+
 In the end, none of these scores are going to make or break someone's game from selling a gajillion copies. Nor do we have enough clout to sink popular games. 
