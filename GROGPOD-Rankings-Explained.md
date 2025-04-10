@@ -24,3 +24,13 @@ Look, we get that people are big fans of certain games. Sometimes to the extent 
 Gamedev is hard work. A lot harder than any of our day jobs here on the pod. Especially for solo devs whose entire bank account is predicated on this 10 year weird passion project of theirs. So while a game might not jive with us for whatever reason, there's always respect to the hard work devs put in behind it. You'd really have to go out of your way to be injecting shitty microtransactions or predatory gameplay behavior into your game for us to have the opinion that you should feel bad for playing or developing that kind of game.
 
 An important point to note is that a lot of the games we cover do have a nonzero price point as well. That matters in terms of consumer critique. If I'm paying for something, I should have some right to express my opinion on it, even if it is some niche $10 indie game that 20 people have every played total. 
+
+## Why the Scores Don't Matter*
+
+The scores we give games only really matter to the podcast hosts. But in aggregate, [our combined rankings list](https://grogpod.zone/rankings/) does pretty well match the overall popularity level of rogue games. It's pretty clear there are some games where we wildly disagree on, and others where one person is the major outlier. Unhappy with how the overall ranking is defaulted to the average? Well that's why we have the median ranking on there as a secondary metric. Some games that have a low average have a high median, but if we went with sorting the scores that way, it would feel like that person's opinion is being filtered out.
+
+An accidentally useful feature of ranking the games gives us a way to see how over or under-rated a game is relative to its steam review popularity. That gives us the ability to surface up "hidden gem" games that we liked a lot more relative to the rest of the gaming universe.
+
+![](https://i.redd.it/a472kpihb99e1.png)
+
+In the end, none of these scores are going to make or break someone's game from selling a gajillion copies. Nor do we have enough clout to sink popular games. 
