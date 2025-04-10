@@ -8,7 +8,7 @@ Sometimes games just don't vibe with some audiences the same way they do with ot
 
 You see it all over IGN, Gamespot, Metacritic, etc. A game comes out, gets a 99/100, best game ever ratings, and is...okay? Similarly: games coming out that are objectively okay, not revolutionary, getting a 75/100 or an 80% and people losing their minds about the scores. The likely culprit here is that games journalism has devolved into using Net Promoter Scores
 
-![](https://en.wikipedia.org/wiki/Net_promoter_score#/media/File:NetPromoterScore-NPS.png)
+![](https://upload.wikimedia.org/wikipedia/commons/3/3c/NetPromoterScore-NPS.png)
 
 Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation. Not so here at GROGPOD industries! The hosts have independent 0-10 scores, with different reasoning and rationales behind their numbers. Some try to adhere to a normal distribution, where most games would be a 6 or 7, great games an 8, and truly groundbreaking innovative actual GOAT titles a 9 or higher. 
 
