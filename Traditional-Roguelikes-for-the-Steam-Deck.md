@@ -5,6 +5,8 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 * __Caves of Qud__ - Best in class gamepad support for a traditional roguelike. Just a phenomenal amount of effort and polish makes this better to play with a gamepad than K+M in my opinion.
 
+* __Invisible, Inc.__ - Native gamepad support
+
 * __Golden Krone Hotel__ - Native gamepad support
 
 * __Jupiter Hell__ - Really good implementation
