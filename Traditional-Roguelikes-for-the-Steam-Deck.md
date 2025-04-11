@@ -58,4 +58,6 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 * __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
 
+* __Pokemon Mystery Dungeon__ - These games run great after some tinkering to get emulation to work. Otherwise a great experience on the Deck. 
+
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
