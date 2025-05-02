@@ -3,6 +3,7 @@
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
 ## 2025
+* [Second Wind - Oh, it’s another roguelike](https://youtu.be/1eEFSGuWo64)
 * [Breaking The Game - The Rise of the Roguelite: Inside a Gaming Phenomenon](https://www.youtube.com/watch?v=f0_6k3ZSf40)
 * [dopey - You Should Play Traditional Roguelikes NOW!](https://www.youtube.com/watch?v=9wB0Bi-V3PY)
 * [thinkygames - Introducing much better genre names to the Thinky Games database!](https://www.youtube.com/watch?v=1iEZDasCceE)
