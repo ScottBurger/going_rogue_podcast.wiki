@@ -11,7 +11,7 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 * __Jupiter Hell__ - Really good implementation
 
-*__Moonring__ - Lots of smart ui/up design cleverness from recent patches. Makes me wish Cogmind had this good of text input support. 
+* __Moonring__ - Lots of smart ui/up design cleverness from recent patches. Makes me wish Cogmind had this good of text input support. 
 
 * __Shattered Pixel Dungeon__
 
