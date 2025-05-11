@@ -65,3 +65,5 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 * __Pokemon Mystery Dungeon__ - These games run great after some tinkering to get emulation to work. Otherwise a great experience on the Deck. 
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
+
+* __Zorbus__ - This technically had gamepad support but enabling it for the steam deck is a chore. It’s buried in the settings menu as a toggle, but even then you have to disable steam overlay to get it working properly. Likely better with a controller profile mapped to the keyboard commands. 
