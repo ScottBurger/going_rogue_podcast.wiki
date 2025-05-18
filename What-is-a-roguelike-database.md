@@ -2,6 +2,8 @@
 
 This is an ongoing list of how people are thinking about the definition of a "roguelike". Attempted to be organized by year of publication
 
+Currently the best take on this definition from a modern standpoint [would be from legendary game director Masahiro Sakurai.](https://youtu.be/atHnu2fKtZA?t=35)
+
 ## 2025
 * [Second Wind - Oh, it’s another roguelike](https://youtu.be/1eEFSGuWo64)
 * [Breaking The Game - The Rise of the Roguelite: Inside a Gaming Phenomenon](https://www.youtube.com/watch?v=f0_6k3ZSf40)
