@@ -1,7 +1,7 @@
 I've tested a lot of traditional roguelikes on my steam deck [for the podcast](https://grogpod.zone). Some have reasonably good support out of the box, and others you can get going very quickly by just using the "WASD Keyboard + Mouse" option and customizing from there. Some games have very good community gamepad layouts already designed as well.
 
 # Starter Layout
-Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the Steam Deck form factor, I made a layout that maps A-M and N-Z to the left touch pad. You switch between them with the R4 button. This should unblock a huge majority of classic input style games without the need to bring up the virtual keyboard every 10 seconds.
+Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the Steam Deck form factor, I made a layout that maps A-M and N-Z to the left touch pad. You switch between them with the R4 button. This should unblock a huge majority of classic input style games without the need to bring up the virtual keyboard every 10 seconds. Example for Cogmind here: steam://controllerconfig/722730/3511440881 
 
 
 # Best In Class Trad RLs on the Steam Deck
