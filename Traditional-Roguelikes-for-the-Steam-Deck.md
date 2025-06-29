@@ -4,7 +4,7 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the Steam Deck form factor, I made a layout that maps A-M and N-Z to the left touch pad. You switch between them with the R4 button. This should unblock a huge majority of classic input style games without the need to bring up the virtual keyboard every 10 seconds.
 
 
-# Best In Class
+# Best In Class Trad RLs on the Steam Deck
 * __Armoured Commander II__ 
 
 * __Caves of Qud__ - Best in class gamepad support for a traditional roguelike. Just a phenomenal amount of effort and polish makes this better to play with a gamepad than K+M in my opinion.
