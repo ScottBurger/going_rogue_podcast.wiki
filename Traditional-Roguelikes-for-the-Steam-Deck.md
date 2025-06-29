@@ -56,7 +56,7 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 # Needs Some Effort
 * __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
 
-* __Cogmind__ - What I would give for this to have Qud level support. Playable, but need some fiddling with either the font sizing, or mapping a zoom button. Terminal hacking via the on-screen keypad is cumbersome, but manageable.
+* __Cogmind__ - [Custom gamepad link here](steam://controllerconfig/722730/3511440881) What I would give for this to have Qud level support. Playable, but need some fiddling with either the font sizing, or mapping a zoom button. Terminal hacking via the on-screen keypad is cumbersome, but manageable.
 
 * __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
 
