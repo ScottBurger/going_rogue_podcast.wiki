@@ -32,11 +32,9 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 
 * __Dwarf Fortress__ - I'm amazed this works even remotely. The aspect of a zoom in/out button is 100% needed, but once those are mapped to your favorite controls (I used L4, R4) it's great.
 
-* __HyperRogue__ - Works great, just use trackpad mouse and trigger for mouse click.
+* __HyperRogue__ - Works great, just use trackpad mouse and right trigger for mouse click.
 
 * __Mainframe Defenders__ - Works great
-
-* __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. 
 
 * __One Way Heroics__ - The music here is missing by default, but can be tinkered to get working. Even on mute it plays pretty well out of the box.
 
@@ -56,13 +54,15 @@ I've tested a lot of traditional roguelikes on my steam deck [for the podcast](h
 # Needs Some Effort
 * __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
 
-* __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ What I would give for this to have Qud level support. Playable, but need some fiddling with either the font sizing, or mapping a zoom button. Terminal hacking via the on-screen keypad is cumbersome, but manageable.
+* __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ Arrow keys mapped to D-Pad, mouse to do most stuff. A-Z keys mapped to left trackpad, switch via R4 button from A-M and N-Z.
 
 * __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
 
 * __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
 
-* __Pokemon Mystery Dungeon__ - These games run great after some tinkering to get emulation to work. Otherwise a great experience on the Deck. 
+* __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
+
+* __Pokemon Mystery Dungeon__ - See Shiren above for similar setup on MelonDS.
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
