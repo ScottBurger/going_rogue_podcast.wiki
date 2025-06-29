@@ -10,7 +10,16 @@ You see it all over IGN, Gamespot, Metacritic, etc. A game comes out, gets a 99/
 
 ![](https://upload.wikimedia.org/wikipedia/commons/3/3c/NetPromoterScore-NPS.png)
 
-Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation. Not so here at GROGPOD industries! The hosts have independent 0-10 scores, with different reasoning and rationales behind their numbers. Some try to adhere to a normal distribution, where most games would be a 6 or 7, great games an 8, and truly groundbreaking innovative actual GOAT titles a 9 or higher. 
+Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation. This creates a really shitty ecosystem for nuanced discussion. Games that are truly revolutionary and ground-breaking should be rare and recognized as such. If every game is a 9/10, then no game is groundbreaking. Yeah, it might be your favorite game of all time and that's okay. But then that's what your own personal ranking system is for. 
+
+
+## Podcast Rankings
+
+![](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/hist.PNG)
+
+The podcast rankings distribution as of 2025-06-28. Overall, most games fall into a 6-7. In the end, the actual score itself doesn't really matter, but more where it's relative ranking to the other games is. 
+
+The hosts have independent 0-10 scores, with different reasoning and rationales behind their numbers. Some try to adhere to a normal distribution, where most games would be a 6 or 7, great games an 8, and truly groundbreaking innovative actual GOAT titles a 9 or higher. 
 
 Not every game can, or should, be a 10/10 in our eyes for the most part. It's not like a checklist of "has a tutorial, so there's one point - has controller support, another point...". There are quite literally genre-defining games that are titanic hegemons in which other games truly do exist in their shadow. Which games those are depends on your own personal tastes. But it's that kind of idea that pushes us into 10/10 territory.
 
