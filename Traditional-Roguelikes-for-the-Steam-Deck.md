@@ -42,7 +42,7 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Mainframe Defenders__ 
 
-* __One Way Heroics__ - The music here is missing by default, but can be tinkered to get working. Even on mute it plays pretty well out of the box.
+* __One Way Heroics__ - use the community layout by “SkyLordGuy”
 
 * __Path of Achra__ 
 
