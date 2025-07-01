@@ -57,10 +57,22 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 * __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
 
 
-# Needs Some Effort
+# Emulator-based
+( Most of these run really well on the steam deck via [Retroarch]9https://www.youtube.com/watch?v=Bbr0a6b1qHI) )
+
 * __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
 
 * __Cave Noire__ - Fun game for a Gameboy emulator
+
+* __Fatal Labyrinth__ - Needs a Sega Genesis emulator, but otherwise controls well
+
+* __Pokemon Mystery Dungeon__ - See Shiren above for similar setup on MelonDS.
+
+* __Powder__ - Need a gameboy emulator to run it, [but the ROM is here](http://www.zincland.com/powder/index.php?pagename=release)
+
+
+
+# Needs Some Effort
 
 * __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ Arrow keys mapped to D-Pad, mouse to do most stuff. A-Z keys mapped to left trackpad, switch via R4 button from A-M and N-Z.
 
@@ -68,13 +80,7 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
 
-* __Fatal Labyrinth__ - Needs a Sega Genesis emulator, but otherwise controls well
-
 * __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
-
-* __Pokemon Mystery Dungeon__ - See Shiren above for similar setup on MelonDS.
-
-* __Powder__ - Need an emulator to run it, [but the ROM is here](http://www.zincland.com/powder/index.php?pagename=release)
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
