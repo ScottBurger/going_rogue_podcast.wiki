@@ -66,6 +66,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Fatal Labyrinth__ - Needs a Sega Genesis emulator, but otherwise controls well
 
+* __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
+
 * __Pokemon Mystery Dungeon__ - See Shiren above for similar setup on MelonDS.
 
 * __Powder__ - Need a gameboy emulator to run it, [but the ROM is here](http://www.zincland.com/powder/index.php?pagename=release)
@@ -79,8 +81,6 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 * __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
 
 * __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
-
-* __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
