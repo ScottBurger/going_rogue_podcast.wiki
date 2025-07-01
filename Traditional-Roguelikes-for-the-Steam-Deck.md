@@ -58,7 +58,7 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 
 # Emulator-based
-( Most of these run really well on the steam deck via [Retroarch]9https://www.youtube.com/watch?v=Bbr0a6b1qHI) )
+( Most of these run really well on the steam deck via [Retroarch](https://www.youtube.com/watch?v=Bbr0a6b1qHI) )
 
 * __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
 
