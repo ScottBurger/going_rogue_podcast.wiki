@@ -25,6 +25,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Terminus: Zombie Survivors__ 
 
+* __WazHack__ 
+
 # WASD with Mouse Trackpad
 * __868-Hack__ 
 
@@ -53,8 +55,6 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 * __Rogue Fable III__ 
 
 * __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
-
-* __WazHack__ 
 
 
 # Needs Some Effort
