@@ -80,6 +80,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 # Needs Some Effort
 
+* __Brogue__ - Download .exe, run with proton experimental. 
+
 * __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ Arrow keys mapped to D-Pad, mouse to do most stuff. A-Z keys mapped to left trackpad, switch via R4 button from A-M and N-Z.
 
 * __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
