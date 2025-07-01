@@ -28,6 +28,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 # WASD with Mouse Trackpad
 * __868-Hack__ 
 
+* __Ancient Domains of Mystery__
+
 * __Approaching Infinity__
 
 * __Desktop Dungeons / Rewind__ 
