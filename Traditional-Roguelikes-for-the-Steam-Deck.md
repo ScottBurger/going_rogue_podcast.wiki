@@ -60,15 +60,21 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 # Needs Some Effort
 * __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
 
+* __Cave Noire__ - Fun game for a Gameboy emulator
+
 * __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ Arrow keys mapped to D-Pad, mouse to do most stuff. A-Z keys mapped to left trackpad, switch via R4 button from A-M and N-Z.
 
 * __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
 
 * __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
 
+* __Fatal Labyrinth__ - Needs a Sega Genesis emulator, but otherwise controls well
+
 * __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
 
 * __Pokemon Mystery Dungeon__ - See Shiren above for similar setup on MelonDS.
+
+* __Powder__ - Need an emulator to run it, [but the ROM is here](http://www.zincland.com/powder/index.php?pagename=release)
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
