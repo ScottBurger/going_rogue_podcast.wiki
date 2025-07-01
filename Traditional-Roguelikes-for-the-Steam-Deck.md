@@ -92,4 +92,6 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
+* __Unreal World__ - Load with Proton Experimental. Use "Wehrwolf's URW Binding" by GhostLord in the community layouts.
+
 * __Zorbus__ - This technically had gamepad support but enabling it for the steam deck is a chore. It’s buried in the settings menu as a toggle, but even then you have to disable steam overlay to get it working properly. Likely better with a controller profile mapped to the keyboard commands. 
