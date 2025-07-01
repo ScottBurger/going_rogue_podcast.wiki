@@ -17,8 +17,6 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Moonring__ 
 
-* __Shattered Pixel Dungeon__ 
-
 * __Shiren the Wanderer: The Mystery of Serpentcoil Island__
 
 * __Tangledeep__ 
