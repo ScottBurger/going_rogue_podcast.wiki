@@ -54,6 +54,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Rogue Fable III__ 
 
+* __Shattered Pixel Dungeon__ - Works very well via the touchscreen interface directly.
+
 * __Warsim: The Realm of Aslona__ - (Not technically a trad RL, but including anyway) Download the community input mapping for the 0-9 number wheel on the trackpad and you're golden. I think I actually prefer playing Warsim on the Deck as opposed to my pc. 
 
 
