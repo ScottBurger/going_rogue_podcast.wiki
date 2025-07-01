@@ -17,6 +17,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Moonring__ 
 
+* __Rogue-FP__ - Native controller support, if a little janky.
+
 * __Shiren the Wanderer: The Mystery of Serpentcoil Island__
 
 * __Tangledeep__ 
