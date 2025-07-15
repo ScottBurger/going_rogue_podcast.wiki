@@ -9,7 +9,7 @@ Currently the best take on this definition from a modern standpoint [would be fr
 * [Breaking The Game - The Rise of the Roguelite: Inside a Gaming Phenomenon](https://www.youtube.com/watch?v=f0_6k3ZSf40)
 * [dopey - You Should Play Traditional Roguelikes NOW!](https://www.youtube.com/watch?v=9wB0Bi-V3PY)
 * [thinkygames - Introducing much better genre names to the Thinky Games database!](https://www.youtube.com/watch?v=1iEZDasCceE)
-* [doshdoshingon - The rise of roguelites… and Teleglitch!](https://youtu.be/FT6XfaHgyh0)
+* [doshdoshington - The rise of roguelites… and Teleglitch!](https://youtu.be/FT6XfaHgyh0)
 
 ## 2024
 * [VDGMS - Roguelikes vs Metroidvanias](https://www.youtube.com/watch?v=nXCFdqRsszA)
