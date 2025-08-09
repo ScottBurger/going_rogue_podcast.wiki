@@ -70,6 +70,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Cave Noire__ - Fun game for a Gameboy emulator
 
+* __Dragon Crystal__ - Sega-based, very similar to Fatal Labyrinth
+
 * __Fatal Labyrinth__ - Needs a Sega Genesis emulator, but otherwise controls well
 
 * __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
