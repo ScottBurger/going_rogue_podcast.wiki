@@ -29,5 +29,6 @@ The goal is to have some protected steam tag that keeps the filthy, real-time, p
 Alternatives:
 * Berlin Rogue
 * NetHack-like
+* Hacklike (opening up the door for Hacklites)
 * Grid Bumper
 * 90s Roguelike
