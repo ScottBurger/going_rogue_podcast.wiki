@@ -17,6 +17,10 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Jupiter Hell__ 
 
+* __Jupiter Hell Classic__
+
+* __DoomRL__ - Great controller support via the [total conversion backport mod for Jupiter Hell Classic](https://steamcommunity.com/sharedfiles/filedetails/?id=3546191026)
+
 * __Moonring__ 
 
 * __Rogue-FP__ - Native controller support, if a little janky.
@@ -89,8 +93,6 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 * __Brogue__ - Download .exe, run with proton experimental. 
 
 * __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ Arrow keys mapped to D-Pad, mouse to do most stuff. A-Z keys mapped to left trackpad, switch via R4 button from A-M and N-Z.
-
-* __DoomRL__ - There are linux builds, but the easiest way I found was to just download the .exe, load as a non-steam game and play with proton. Then remapping the controls all over.
 
 * __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
 
