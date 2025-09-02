@@ -16,6 +16,8 @@ Approachable, fun for people who have never played a traditional roguelike befor
 * Dungeonmans
 * Torneko's Great Adventure
 * Shiren the Wanderer
+* Moonring
+* Tangledeep
 
 # The Second Circle: RPG Rogues
 
