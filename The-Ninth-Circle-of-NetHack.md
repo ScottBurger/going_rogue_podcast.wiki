@@ -28,6 +28,7 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 * Dwarf Fortress
 * Approaching Infinity
 * Unreal World
+* HyperRogue
 
 
 
@@ -41,6 +42,7 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 
 * Brogue
 * The Ground Gives Way
+* Rogue-FP
 
 
 # The Sixth Circle: Hard Ascii - You Will Die Here
