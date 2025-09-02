@@ -29,6 +29,7 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 * Approaching Infinity
 * Unreal World
 * HyperRogue
+* Cataclysm: Dark Days Ahead
 
 
 
@@ -36,6 +37,7 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 
 * Cogmind
 * Dungeon Crawl Stone Soup
+* Zorbus
 
 
 # The Fourth Circle: Easy Ascii
@@ -43,6 +45,7 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 * Brogue
 * The Ground Gives Way
 * Rogue-FP
+* Rogue (1980)
 
 
 # The Sixth Circle: Hard Ascii - You Will Die Here
@@ -53,16 +56,17 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 
 
 
-# The Seventh Circle: More Is More
-
-* Cataclysm: Dark Days Ahead
+# The Seventh Circle: The First Roguelikes
+* Moria
+* Hack
+* Larn
+* Omega
 
 
 # The Eighth Circle: Strict Berlin Roguelikes
 
 * ADOM
 * Angband
-* Zorbus
 * Gnollhack
 
 # The Ninth Circle: NetHack
