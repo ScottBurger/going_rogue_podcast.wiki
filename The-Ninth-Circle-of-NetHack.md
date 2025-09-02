@@ -35,15 +35,15 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 
 * Cogmind
 * Dungeon Crawl Stone Soup
-*
 
-The Fourth Circle: Easy Ascii
+
+# The Fourth Circle: Easy Ascii
 
 * Brogue
 * The Ground Gives Way
 
 
-# The Sixth Circle: You Will Die Here
+# The Sixth Circle: Hard Ascii - You Will Die Here
 
 * IVAN
 * Infra Arcana
