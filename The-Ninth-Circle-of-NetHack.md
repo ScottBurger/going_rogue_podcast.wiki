@@ -54,6 +54,7 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 
 * IVAN
 * Infra Arcana
+* Sil-q
 
 
 
