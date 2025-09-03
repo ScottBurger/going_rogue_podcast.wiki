@@ -16,14 +16,14 @@ Approachable, fun for people who have never played a traditional roguelike befor
 * Dungeonmans
 * Torneko's Great Adventure
 * Shiren the Wanderer
-* Moonring
+* Pokémon Mystery Dungeon
 * Tangledeep
 
 # The Second Circle: RPG Rogues
 
 Games that are roguelike in inspiration, and adopt large open-world gameplay
 
-* Pokemon Mystery Dungeon
+* Moonring
 * Tales of Maj'Eyal
 * Caves of Qud
 * Armoured Commander II
