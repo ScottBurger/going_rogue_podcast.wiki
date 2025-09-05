@@ -75,3 +75,5 @@ Games that are roguelike in inspiration, and adopt large open-world gameplay
 # The Ninth Circle: NetHack
 
 If you've made it this far, you've journeyed far and wide. Welcome to the labyrinthine lair of keyboard commands a mile long. A place where regex commands look like intricate portrayals of dungeon crawling epics.
+
+https://www.thegreatestgameyouwilleverplay.com/
