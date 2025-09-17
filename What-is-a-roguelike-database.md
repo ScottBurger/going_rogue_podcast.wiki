@@ -54,6 +54,9 @@ Currently the best take on this definition from a modern standpoint [would be fr
 ## 2016
 * [Fulgur14 - HyperRogue FAQ](https://www.roguetemple.com/z/hyper/faq.php)
 
+## 2014
+* [Temple of the Roguelike - A Classic Roguelike](https://blog.roguetemple.com/roguelike-definition/)
+
 ## 2013
 * [Darren Grey - Screw the Berlin Interpretation!](https://archive.ph/sx9EW)
 * [Spelunky Wiki - Roguelike](https://spelunky.fandom.com/wiki/Roguelike?oldid=11644)
