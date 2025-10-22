@@ -5,6 +5,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 Currently the best take on this definition from a modern standpoint [would be from legendary game director Masahiro Sakurai.](https://youtu.be/atHnu2fKtZA?t=35)
 
 ## 2025
+* [Roguepod Litecast - Roguelikes, Roguelites, and Metaprogression](https://shows.acast.com/roguepod-litecast/episodes/68f858cd8125b849f86182ea)
 * [Second Wind - Oh, it’s another roguelike](https://youtu.be/1eEFSGuWo64)
 * [Breaking The Game - The Rise of the Roguelite: Inside a Gaming Phenomenon](https://www.youtube.com/watch?v=f0_6k3ZSf40)
 * [dopey - You Should Play Traditional Roguelikes NOW!](https://www.youtube.com/watch?v=9wB0Bi-V3PY)
