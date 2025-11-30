@@ -46,6 +46,7 @@ Currently the best take on this definition from a modern standpoint [would be fr
 * [Eggplant gamedev podcast - Taking Back Roguelikes with Raigan Burns](https://eggplant.show/11-taking-back-roguelikes-with-raigan-burns)
 
 ## 2018
+* [Design Doc - The Evolution of Roguelike Design - How Rogue led to FTL, Spelunky, and So Many More](https://www.youtube.com/watch?v=uM588ci-sMQ)
 * [OlexaYT - WHAT IS A ROGUELIKE? [Roguelike vs Roguelite]](https://www.youtube.com/watch?v=koxMgiQhZf4)
 * [RPG Codex - Roguelike Taxonomy Flowchart meme](https://rpgcodex.net/forums/threads/the-codex-of-roguelikes.71097/page-64#post-5723468)
 
