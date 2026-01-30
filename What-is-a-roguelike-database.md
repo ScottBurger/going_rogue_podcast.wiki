@@ -4,6 +4,9 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 Currently the best take on this definition from a modern standpoint [would be from legendary game director Masahiro Sakurai.](https://youtu.be/atHnu2fKtZA?t=35)
 
+## 2026
+* [MandaloreGaming - Rogue Review](https://www.youtube.com/watch?v=JkyIlKnMErM)
+
 ## 2025
 * [Design Doc - Roguelikes Are Getting Weird](https://www.youtube.com/watch?v=_xYSQe9oq6c) 
 * [Rock, Paper, Shotgun - Why are there so many bloody roguelikes or roguelites, and what really makes a game roguish?](https://www.rockpapershotgun.com/why-are-there-so-many-bloody-roguelikes-or-roguelites-and-what-really-makes-a-game-roguish)
