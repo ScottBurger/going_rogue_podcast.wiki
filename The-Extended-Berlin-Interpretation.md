@@ -1,0 +1,19 @@
+Rules used for determining how officially "roguelike" a game is
+
+https://www.roguebasin.com/index.php/Berlin_Interpretation
+https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
+
+1. The game can be easily confused for NetHack from across a room of minimum 10 feet.
+2. The game must irrationally upset as many people as possible by calling it a 'roguelike'
+3. It must have a unique keybind for every action in the game. A minimum of 75 button inputs at least.
+4. There has to be a lengthy character creation sequence in which you determine the color of the character's eyes and their star sign, both of which are never referenced again in actual gameplay.
+5. The game must take at least 5 times as long to learn how to play than to die in it.
+6. It cannot, under any circumstances, be visually appealing.
+7. There must be at least 7 different enemy types that all share the same ascii character that can be encountered at any moment.
+8. The game must make people irrationally angry when a different game that's vaguely similar to it is a lot more popular.
+9. The game MUST be playable on a PDP-11/70.
+10. The game MUST be playable via SSH in a Unix-based terminal.
+11. The game MUST be able to be found in a museum next to a Commodore64 and/or something that runs on punch cards.
+12. Keybinds cannot be re-used for similar actions. CTRL+P to pick up an object, CTRL+p to pause the game. ALT+P to peel specifically a banana object found in the game ONLY. ALT+p to have the main character urinate (or pee) in a specified direction.
+13. Has to use vi keys for movement.
+14. The game must be susceptible to link rot. If the link is already rotted, the game must be sourced via suspicious eBay sellers offering unmarked 10" floppy disks.
