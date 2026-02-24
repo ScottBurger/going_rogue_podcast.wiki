@@ -11,8 +11,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 2. The game must irrationally upset as many people as possible by calling it a 'roguelike'
 3. It must have a unique keybind for every action in the game. A minimum of 75 button inputs at least.
 4. There has to be a lengthy character creation sequence in which you determine the color of the character's eyes and their star sign, both of which are never referenced again in actual gameplay.
-
-4.567. Failure to abide by any of these rules automatically makes the game a 'roguelite'.
+4. Failure to abide by any of these rules automatically makes the game a 'roguelite'.
 5. The game must take at least 5 times as long to learn how to play than to die in it.
 6. It cannot, under any circumstances, be visually appealing.
 7. There must be at least 7 different enemy types that all share the same ascii character that can be encountered at any moment.
