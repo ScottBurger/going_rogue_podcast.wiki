@@ -63,10 +63,12 @@ Currently the best take on this definition from a modern standpoint [would be fr
 
 ## 2014
 * [Temple of the Roguelike - A Classic Roguelike](https://blog.roguetemple.com/roguelike-definition/)
+* [Giant Bomb - The Roguelike Renaissance](https://web.archive.org/web/20141113045834/http://www.giantbomb.com/profile/yeah_write/blog/the-roguelike-renaissance/96484/)
 
 ## 2013
 * [Darren Grey - Screw the Berlin Interpretation!](https://archive.ph/sx9EW)
 * [Spelunky Wiki - Roguelike](https://spelunky.fandom.com/wiki/Roguelike?oldid=11644)
+* [Penny Arcade - What the hell is a roguelike? We try to hash out a definition](https://web.archive.org/web/20130607061437/http://penny-arcade.com/report/article/what-the-hell-is-a-roguelike-we-try-to-hash-out-a-definition)
 
 ## 2012
 
