@@ -6,10 +6,12 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 
 # The Rules of Roguelikes
 
+0. The game must feature grid-based, turn-based, hack-and-slash combat driven from keyboard-only inputs in a non-modal manner in a procedurally-generated world complete with emergent gameplay, resource management, exploration, a single player character, monsters being similar to the player character, tactical challenge, ASCII, dungeons, and numbers. If any one of these items is not present, the game is automatically a roguelite.
 1. The game can be easily confused for NetHack from across a room of minimum 10 feet.
 2. The game must irrationally upset as many people as possible by calling it a 'roguelike'
 3. It must have a unique keybind for every action in the game. A minimum of 75 button inputs at least.
 4. There has to be a lengthy character creation sequence in which you determine the color of the character's eyes and their star sign, both of which are never referenced again in actual gameplay.
+4.567. Failure to abide by any of these rules automatically makes the game a 'roguelite'.
 5. The game must take at least 5 times as long to learn how to play than to die in it.
 6. It cannot, under any circumstances, be visually appealing.
 7. There must be at least 7 different enemy types that all share the same ascii character that can be encountered at any moment.
@@ -23,3 +25,5 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 15. Making the game longer automatically makes it better.
 16. The game can be easily confused for The Matrix code from across a room of minimum 7 feet.
 17. Dungeons of Dredmor must be acknowledged as the first good roguelike game somewhere.
+18. If the game is popular, it is by definition a 'roguelite'.
+19. There must be an Angband fork of it for the game to be considered a true roguelike.
