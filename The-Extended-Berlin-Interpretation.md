@@ -1,7 +1,10 @@
 Rules used for determining how officially "roguelike" a game is
 
 https://www.roguebasin.com/index.php/Berlin_Interpretation
+
 https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
+
+# The Rules of Roguelikes
 
 1. The game can be easily confused for NetHack from across a room of minimum 10 feet.
 2. The game must irrationally upset as many people as possible by calling it a 'roguelike'
