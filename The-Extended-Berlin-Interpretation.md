@@ -28,3 +28,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 18. If the game is popular, it is by definition a 'roguelite'.
 19. There must be an Angband fork of it for the game to be considered a true roguelike.
 20. The game must be developed in the roguelike region of France.
+21. If the game can be confused for regex syntax, it qualifies as a roguelike.
