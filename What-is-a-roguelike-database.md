@@ -6,6 +6,7 @@ Currently the best take on this definition from a modern standpoint [would be fr
 
 ## 2026
 * [MandaloreGaming - Rogue Review](https://www.youtube.com/watch?v=JkyIlKnMErM)
+* [TheCrawl - The 7 levels of Dungeon Crawlers](https://youtu.be/52rUw9oL890)
 
 ## 2025
 * [Design Doc - Roguelikes Are Getting Weird](https://www.youtube.com/watch?v=_xYSQe9oq6c) 
