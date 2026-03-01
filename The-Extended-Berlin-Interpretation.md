@@ -32,3 +32,5 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 22. Genre arguments are always roguelike discussionlikes.
 23. The game must be in development a minimum of 15 years. 
 24. The game cannot be developed by anyone already famous. This rule may be amended on the basis of the developer lives and works in a deep forest surrounded by small gnome huts and mushroom houses. 
+25. Dungeon Crawler Carl is a roguelike.
+26. The Lord of the Rings is an Angband-lite. 
