@@ -76,6 +76,10 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 # Emulator-based
 ( Most of these run really well on the steam deck via [Retroarch](https://www.youtube.com/watch?v=Bbr0a6b1qHI) )
 
+* __AGB Rogue__ - Gameboy ROM [can be found here](https://sites.google.com/site/donnierussellii/gba-games)
+
+* __AGB Hack__ - Gameboy ROM [can be found here](https://sites.google.com/site/donnierussellii/gba-games)
+
 * __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
 
 * __Cave Noire__ - Fun game for a Gameboy emulator
