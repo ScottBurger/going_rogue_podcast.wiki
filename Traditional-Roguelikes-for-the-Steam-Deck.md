@@ -90,6 +90,10 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Mystery Dungeon: Shiren the Wanderer__ - Works great with the MelonDS emulator and some settings to get the top screen to be smaller. [MelonDS] Config -> screen layout: horizontal, screen sizing: auto. [In-game] Dungeon Settings -> Top Screen: Overall map, Touch Screen: Map off. Same for Pokemon Mystery Dungeon.
 
+* __NDSLarn__ - NDS rom [can be found here](https://sites.google.com/site/donnierussellii/nds-games?authuser=0)
+
+* __NDSMoria__ - NDS rom [can be found here](https://sites.google.com/site/donnierussellii/nds-games?authuser=0)
+
 * __Pokemon Mystery Dungeon__ - See Shiren above for similar setup on MelonDS.
 
 * __Powder__ - Need a gameboy emulator to run it, [but the ROM is here](http://www.zincland.com/powder/index.php?pagename=release)
