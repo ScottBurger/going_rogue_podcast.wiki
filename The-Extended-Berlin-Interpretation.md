@@ -36,3 +36,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 26. The Lord of the Rings is an Angband-lite. 
 27. There must be a minimum of 4 sokobon games within the main dungeon.
 28. Video-oriented podcasts are pod-lites.
+29. Only people over the age of 35 can play roguelikes. Any game played by someone under 35 is a rogue-lite.
