@@ -37,3 +37,6 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 27. There must be a minimum of 4 sokobon games within the main dungeon.
 28. Video-oriented podcasts are pod-lites.
 29. Only people over the age of 35 can play roguelikes. Any game played by someone under 35 is a rogue-lite.
+30. All roguelikes are inherently better than rogue-lites. 
+31. The game must require 0-9 numpad movement. 
+32. If the game utilizes a mouse for any input, it’s a rogue-lite. 
