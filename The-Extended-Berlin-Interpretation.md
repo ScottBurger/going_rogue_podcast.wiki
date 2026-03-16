@@ -42,3 +42,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 32. If the game utilizes a mouse for any input, it’s a rogue-lite.
 33. A roguelike’s development budget cannot exceed $634.75, otherwise it is a rogue-lite.  
 34. If the game is not listed on roguebasin, it is a rogue-lite. 
+35. All roguelikes are inherently better than all rogue-lites, all of which are objectively bad games. 
