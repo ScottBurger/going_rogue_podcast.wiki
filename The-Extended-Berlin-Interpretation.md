@@ -43,4 +43,6 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 33. A roguelike’s development budget cannot exceed $634.75, otherwise it is a rogue-lite.  
 34. If the game is not listed on roguebasin, it is a rogue-lite. 
 35. All roguelikes are inherently better than all rogue-lites, all of which are objectively bad games.
-36. Nethack is the best roguelike because it’s the most complicated and most random. 
+36. Nethack is the best roguelike because it’s the most complicated and most random.
+37. Any definitions of roguelikes can only be defined by 4 indie gamedevs attending a conference in Berlin.
+38. When Spelunky and Binding of Isaac started calling themselves roguelikes, they unrightfully stole the definition from the true and rightful owners of it: fans of Angband, NetHack, and ADOM. Only fans of those games can call themselves true roguelike players and fans of all other games are dirty, unwashed heathen masses who need graphics and controller input to be entertained. Also roguelike fans aren't mad about it. Don't put it in the newspaper that they're mad.
