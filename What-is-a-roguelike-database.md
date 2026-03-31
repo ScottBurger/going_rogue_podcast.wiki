@@ -49,6 +49,7 @@ Currently the best take on this definition from a modern standpoint [would be fr
 * [Design Doc - The Evolution of Roguelike Design - How Rogue led to FTL, Spelunky, and So Many More](https://www.youtube.com/watch?v=uM588ci-sMQ)
 * [Eggplant gamedev podcast - Taking Back Roguelikes with Raigan Burns](https://eggplant.show/11-taking-back-roguelikes-with-raigan-burns)
 * [Mr Wendal on games - Roguelikes & the benefits of permenantly dying](https://youtu.be/C-FTSeBVhuQ)
+* [Nostalgia Nerd - Why are Roguelikes called Roguelikes?](https://www.youtube.com/watch?v=C8Pw4VV_QX4)
 
 ## 2018
 * [Design Doc - The Evolution of Roguelike Design - How Rogue led to FTL, Spelunky, and So Many More](https://www.youtube.com/watch?v=uM588ci-sMQ)
