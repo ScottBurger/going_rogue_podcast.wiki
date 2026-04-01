@@ -8,6 +8,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 
 0. The game must feature grid-based, turn-based, Western fantasy style hack-and-slash combat driven from keyboard-only inputs in a non-modal manner in a procedurally generated world complete with emergent gameplay, resource management, exploration, a single player character, monsters being similar to the player character, tactical challenge, ASCII, dungeons, and numbers. If any one of these items is not present, the game is automatically a roguelite.
 1. The game must be easily confused for NetHack from across a room of minimum 10 feet.
+2. Roguelikes are good. Rogue-lites are bad.
 3. It must have a unique keybind for every action in the game. A minimum of 75 button inputs at least.
 4. There has to be a lengthy character creation sequence in which you determine the color of the character's eyes and their star sign, both of which are never referenced again in actual gameplay.
 4. Failure to abide by any of these rules automatically makes the game a 'roguelite'.
