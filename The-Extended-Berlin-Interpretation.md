@@ -51,3 +51,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 41. Only roguelike fans know the struggle of having to defend the rules of genre definition. Metalheads, fans of metroidvania or soulsborne games, wine enthusiasts, and Linux sysadmins do not understand the struggle we face for holding on to archaic definitions of a niche hobby topic. 
 42. The game MUST have a dedicated post about it on the usenet subforum rec.games.rogue otherwise it is automatically classified as a rogue-lite.
 43. In order to satisfy the Merlin Interpretation, the game must have wizards.
+44. PvP roguelikes are called “board games”
