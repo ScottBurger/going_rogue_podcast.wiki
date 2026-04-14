@@ -52,3 +52,5 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 42. The game MUST have a dedicated post about it on the usenet subforum rec.games.rogue otherwise it is automatically classified as a rogue-lite.
 43. In order to satisfy the Merlin Interpretation, the game must have wizards.
 44. PvP roguelikes are called “board games”
+45. True roguelikes must have a custom engine for their game only. If the game uses a game engine like Unity or GameMaker, it is automatically a rogue-lite. 
+46. All true roguelikes must be written in C, but C++ will suffice in an emergency. 
