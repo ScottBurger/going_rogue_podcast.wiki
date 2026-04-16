@@ -1,6 +1,6 @@
 # YOU RATED MY FAVORITE GAME A 6!!!
 
-If you're on this page, your blood pressure is through the roof, you've been pacing furiously around your room, and about to have steam shoot out of your ears. The GROGPOD happened to rate a game you really like a 6. Look, it happens to all of us, it's nothing to be ashamed of. 
+If you're on this page, your blood pressure is through the roof, you've been pacing furiously around your room, and about to have steam shoot out of your ears. [The GROGPOD](https://grogpod.zone) happened to rate a game you really like a 6. Look, it happens to all of us, it's nothing to be ashamed of. 
 
 Sometimes games just don't vibe with some audiences the same way they do with others, and that's fine. Even games that are massively popular might fall flat with one of the people on the podcast for whatever reason. Maybe that experimental breakfast we ate this morning has finally caught up to us? Maybe the art style just wasn't someone's cup of tea?
 
