@@ -5,6 +5,7 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 Currently the best take on this definition from a modern standpoint [would be from legendary game director Masahiro Sakurai.](https://youtu.be/atHnu2fKtZA?t=35)
 
 ## 2026
+* [Polygon - 10 Years later, Enter the Gungeon's creators reflect on a genre in existential crisis](https://www.polygon.com/enter-the-gungeon-10-year-anniversary/)
 * [MandaloreGaming - Rogue Review](https://www.youtube.com/watch?v=JkyIlKnMErM)
 * [TheCrawl - The 7 levels of Dungeon Crawlers](https://youtu.be/52rUw9oL890)
 
