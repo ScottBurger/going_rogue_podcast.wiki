@@ -4,6 +4,8 @@ This is an ongoing list of how people are thinking about the definition of a "ro
 
 Currently the best take on this definition from a modern standpoint [would be from legendary game director Masahiro Sakurai.](https://youtu.be/atHnu2fKtZA?t=35)
 
+The special episode that we recorded for the [podcast on the topic can be found here](https://grogpod.zone/2023-10-11-what-is-a-roguelike/)
+
 ## 2026
 * [Polygon - 10 Years later, Enter the Gungeon's creators reflect on a genre in existential crisis](https://www.polygon.com/enter-the-gungeon-10-year-anniversary/)
 * [MandaloreGaming - Rogue Review](https://www.youtube.com/watch?v=JkyIlKnMErM)
