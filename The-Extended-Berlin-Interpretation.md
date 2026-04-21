@@ -20,7 +20,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 10. The game MUST be playable via SSH in a Unix-based terminal.
 11. The game MUST be able to be found in a museum next to a Commodore64 and/or something that runs on punch cards.
 12. Keybinds cannot be re-used for similar actions. CTRL+P to pick up an object, CTRL+p to pause the game. ALT+P to peel specifically a banana object found in the game ONLY. ALT+p to have the main character urinate (or pee) in a specified direction.
-13. Has to use vi keys for movement.
+13. Has to use vi keys for movement. The game must also use a manner befitting vi (or vim) to exit the game.
 14. The game must be susceptible to link rot. If the link is already rotted, the game must be sourced via suspicious eBay sellers offering unmarked 10" floppy disks.
 15. Making the game longer automatically makes it better.
 16. The game can be easily confused for The Matrix code from across a room of minimum 7 feet.
