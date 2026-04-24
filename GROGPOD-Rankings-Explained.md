@@ -22,7 +22,7 @@ This is what our podcast rankings would look like if we used an S-F tier ranking
 
 ![](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/grogpod_hist_20260424.PNG)
 
-The podcast rankings distribution as of 2025-06-28. [Overall, most games fall into a 6-7. In the end, the actual score itself doesn't really matter, but more where it's relative ranking to the other games is.](https://docs.google.com/spreadsheets/d/1wf34T9sseGKv_VtQMcjRq6WuFWj33uU9cbU4oUlZGt8/edit?gid=980824831#gid=980824831) Don't like how we default to ranking things by average? Sort it by median! Don't like my scores? Jump to Colin's ranking tab instead. The raw data is out there. Pick and choose what story best suits what you want out of the ranking system.
+The podcast rankings distribution as of 2026-04-24. [Overall, most games fall into a 6-7. In the end, the actual score itself doesn't really matter, but more where it's relative ranking to the other games is.](https://docs.google.com/spreadsheets/d/1wf34T9sseGKv_VtQMcjRq6WuFWj33uU9cbU4oUlZGt8/edit?gid=980824831#gid=980824831) Don't like how we default to ranking things by average? Sort it by median! Don't like my scores? Jump to Colin's ranking tab instead. The raw data is out there. Pick and choose what story best suits what you want out of the ranking system.
 
 The hosts have independent 0-10 scores, with different reasoning and rationales behind their numbers. Some try to adhere to a normal distribution, where most games would be a 6 or 7, great games an 8, and truly groundbreaking innovative actual GOAT titles a 9 or higher. 
 
