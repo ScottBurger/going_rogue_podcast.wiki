@@ -22,7 +22,7 @@ This is what our podcast rankings would look like if we used an S-F tier ranking
 
 ![](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/grogpod_hist_20260424.PNG)
 
-The podcast rankings distribution as of 2026-04-24. [Overall, most games fall into a 6-7. In the end, the actual score itself doesn't really matter, but more where it's relative ranking to the other games is.](https://docs.google.com/spreadsheets/d/1wf34T9sseGKv_VtQMcjRq6WuFWj33uU9cbU4oUlZGt8/edit?gid=980824831#gid=980824831) Don't like how we default to ranking things by average? Sort it by median! Don't like my scores? Jump to Colin's ranking tab instead. The raw data is out there. Pick and choose what story best suits what you want out of the ranking system.
+The podcast rankings distribution as of 2026-04-24. [Overall, most games fall into a 6-8. In the end, the actual score itself doesn't really matter, but more where it's relative ranking to the other games is.](https://docs.google.com/spreadsheets/d/1wf34T9sseGKv_VtQMcjRq6WuFWj33uU9cbU4oUlZGt8/edit?gid=980824831#gid=980824831) Don't like how we default to ranking things by average? Sort it by median! Don't like my scores? Jump to Colin's ranking tab instead. The raw data is out there. Pick and choose what story best suits what you want out of the ranking system.
 
 The hosts have independent 0-10 scores, with different reasoning and rationales behind their numbers. Some try to adhere to a normal distribution, where most games would be a 6 or 7, great games an 8, and truly groundbreaking innovative actual GOAT titles a 9 or higher. 
 
@@ -43,6 +43,24 @@ Look, we get that people are big fans of certain games. Sometimes to the extent 
 Gamedev is hard work. A lot harder than any of our day jobs here on the pod. Especially for solo devs whose entire bank account is predicated on this 10 year weird passion project of theirs. So while a game might not jive with us for whatever reason, there's always respect to the hard work devs put in behind it. You'd really have to go out of your way to be injecting shitty microtransactions or predatory gameplay behavior into your game for us to have the opinion that you should feel bad for playing or developing that kind of game.
 
 An important point to note is that a lot of the games we cover do have a nonzero price point as well. That matters in terms of consumer critique. If I'm paying for something, I should have some right to express my opinion on it, even if it is some niche $10 indie game that 20 people have every played total. 
+
+
+## No One Is Paying Us
+
+Look, we aren't professional game journalists. We aren't even popular enough to be clickbait youtubers with shitty takes to farm for views. Think of this more as a book club. Are you really going to blow your wig off because Betty and Gable's old lady book reviews down the street gave Infinite Jest a 6/10? Is that a productive use of your rage? Sometimes we only have 2 weeks to review a game in which people can spend 10,000 hours mastering. We're also adults (most of the time) that have to like pay bills and shit, so sometimes we can't spend 50 hours a week playing a game for a podcast no one is paying us to do just to have internet strangers yell at us in the youtube comment section. 
+
+There's also an engagement trap here that no one talks about. Where do you want us to fall on this chart to make you happy with the bad rating we gave a game?
+
+0 to 5 hours = "why are you rating a game you played for only 5 hours!?"
+5 to 10 hours = "why are you rating a game you played for only 10 hours!?"
+10 to 15 hours = "why are you rating a game you played for only 15 hours!?"
+15 to 20 hours = "why are you rating a game you played for only 20 hours!?"
+20 to 25 hours = "if you didn't like the game, why did you play it for so long!?"
+25+ hours = "if you didn't like the game, why did you play it for so long!?"
+
+
+For bigger games that DO have a "rogue hump" to them, we do try and have at least one person on the podcast beat it and play the expert role telling others why they're wrong. In other cases, bringing in a guest who can tell us why we're wrong. But the end result is that someone out there isn't going to like how we rated a game for whatever reason and there's no way to assuage that person of their opinion. GROGPOD BAD AND YOU SHOULD FEEL BAD.
+
 
 ## Why the Scores Don't Matter*
 
