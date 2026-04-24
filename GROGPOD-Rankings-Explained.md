@@ -12,6 +12,11 @@ You see it all over IGN, Gamespot, Metacritic, etc. A game comes out, gets a 99/
 
 Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation. This creates a really shitty ecosystem for nuanced discussion. Games that are truly revolutionary and ground-breaking should be rare and recognized as such. If every game is a 9/10, then no game is groundbreaking. Yeah, it might be your favorite game of all time and that's okay. But then that's what your own personal ranking system is for. 
 
+## You Woldn't Be Mad If We Used Letter Tiering
+
+![](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/tiers_of_the_grogpod.PNG)
+
+This is what our podcast rankings would look like if we used an S-F tier ranking system instead. As you can see, most games are mid and that's perfectly okay. Not every game belongs in S tier, nor should they. No one would get mad if we called their favorite game a "C-tier" roguelike. Well at least it's not D-tier or god forbid, F-tier! But as soon as you say "C=6/10" people lose their minds. The thing is, we also lose a lot of nuance with our numeric rating system if we just went by letter grouping. How do we rank games WITHIN that group? How do we pick out games that are hidden gems? 
 
 ## Podcast Rankings
 
@@ -24,6 +29,9 @@ The hosts have independent 0-10 scores, with different reasoning and rationales 
 Not every game can, or should, be a 10/10 in our eyes for the most part. It's not like a checklist of "has a tutorial, so there's one point - has controller support, another point...". There are quite literally genre-defining games that are titanic hegemons in which other games truly do exist in their shadow. Which games those are depends on your own personal tastes. But it's that kind of idea that pushes us into 10/10 territory.
 
 Generally we try to stick to a 0-10 scale, with "okay" games being somewhere around a 6 or 7. If we were strictly Gaussian, most games would be between 4 and 6, but since we have a bit of selection bias going on (why would we proactively seek out a 4/10 game to play?) that average is most likely going to drift to the 6-7 range.
+
+
+
 
 ## Games and Identity
 
