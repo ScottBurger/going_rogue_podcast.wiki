@@ -52,10 +52,15 @@ Look, we aren't professional game journalists. We aren't even popular enough to 
 There's also an engagement trap here that no one talks about. Where do you want us to fall on this chart to make you happy with the bad rating we gave a game?
 
 0 to 5 hours = "why are you rating a game you played for only 5 hours!?"
+
 5 to 10 hours = "why are you rating a game you played for only 10 hours!?"
+
 10 to 15 hours = "why are you rating a game you played for only 15 hours!?"
+
 15 to 20 hours = "why are you rating a game you played for only 20 hours!?"
+
 20 to 25 hours = "if you didn't like the game, why did you play it for so long!?"
+
 25+ hours = "if you didn't like the game, why did you play it for so long!?"
 
 
