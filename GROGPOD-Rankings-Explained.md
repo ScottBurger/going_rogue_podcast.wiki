@@ -78,3 +78,7 @@ An accidentally useful feature of ranking the games gives us a way to see how ov
 Are they the highest rated games on our list? Not always, in fact maybe never due to the algorithm. But it's one way we can find some fun in the heap of 10,000+ roguelike games out there. Even if we rate it a 7.5/10.
 
 In the end, none of these scores are going to make or break someone's game from selling a gajillion copies. Nor do we have enough clout to sink popular games. 
+
+## Your Outrage Fuels Our Growth
+
+We're not intending to make you mad by rating game ABC a 6/10, but every instance you spend commenting and making reaction videos to our overall score just fuels the algorithm more.
