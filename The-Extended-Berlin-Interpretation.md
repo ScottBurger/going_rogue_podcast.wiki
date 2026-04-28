@@ -56,3 +56,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 46. All true roguelikes must be written in C, but C++ will suffice in an emergency. 
 47. Discussion about the roguelike genre must be in a turn-based manner. If the discussion is happening in real-time, then it's a roguelike discussion-lite.
 48. The game’s source code must be available and able to be compiled on Linux, otherwise it’s a rogue-lite. 
+49. The major delineation between true, pure blooded traditional roguelikes and Mystery Dungeon games is drawn at gooning.
