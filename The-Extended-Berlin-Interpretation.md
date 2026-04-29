@@ -57,3 +57,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 47. Discussion about the roguelike genre must be in a turn-based manner. If the discussion is happening in real-time, then it's a roguelike discussion-lite.
 48. The game’s source code must be available and able to be compiled on Linux, otherwise it’s a rogue-lite. 
 49. Mystery Dungeon games are traditional roguelikes with gooning.
+50. SQLite is bad. SQLike is good. 
