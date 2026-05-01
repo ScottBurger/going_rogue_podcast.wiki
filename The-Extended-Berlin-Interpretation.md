@@ -59,3 +59,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 49. Mystery Dungeon games are traditional roguelikes with gooning.
 50. SQLite is bad. SQLike is good. 
 51. All roguelite enjoyers are unserious clowns. All pure blooded, glorious roguelike playing master race enthusiasts have long since evolved away from a vestigial sense of humor.
+52. Rogue-lite players are the guy in that meme from Mad Men saying "I feel bad for you", whereas roguelike players are the alpha chad Don Draper replying "I don't think about you at all"
