@@ -18,6 +18,8 @@ Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation.
 
 This is what our podcast rankings would look like if we used an S-F [tier ranking](https://knowyourmeme.com/memes/tier-lists) system instead. As you can see, most games are mid and that's perfectly okay. Not every game belongs in S tier, nor should they. No one would get mad if we called their favorite game a "C-tier" roguelike. Well at least it's not D-tier or god forbid, F-tier! But as soon as you say "C=6/10" people lose their minds. The thing is, we also lose a lot of nuance with our numeric rating system if we just went by letter grouping. How do we rank games WITHIN that group? How do we pick out games that are hidden gems? 
 
+Gaming publications still rely on 10 point scoring systems in order to drive headlines and appear to be objective in their analysis. You wouldn't be wrong to think that if IGN gave a game a 9.8, it would be better under any circumstance than a game rated 9.7. Would those both be S tier? How would you compare an S+++ versus an S- game? Is S tier just grade-washing of A tier?
+
 ## Podcast Rankings
 
 ![](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/grogpod_hist_20260424.PNG)
