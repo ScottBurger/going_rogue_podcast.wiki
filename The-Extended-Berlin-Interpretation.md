@@ -61,3 +61,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 51. All roguelite enjoyers are unserious clowns. All pure blooded, glorious roguelike playing master race enthusiasts have long since evolved away from a vestigial sense of humor.
 52. Rogue-lite players are the guy in that meme from Mad Men saying "I feel bad for you", whereas roguelike players are the alpha chad Don Draper replying "I don't think about you at all"
 53. NetHack is an Angband-lite
+54. People who enjoy rogue-lites are not allowed to enjoy roguelikes and vice versa. 
