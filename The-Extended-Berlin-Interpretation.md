@@ -62,3 +62,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 52. Rogue-lite players are the guy in that meme from Mad Men saying "I feel bad for you", whereas roguelike players are the alpha chad Don Draper replying "I don't think about you at all"
 53. NetHack is an Angband-lite
 54. People who enjoy rogue-lites are not allowed to enjoy roguelikes and vice versa. 
+55. The Berlin Interpretation is supposed to be a separator to protect traditional roguelikes. Think of it as a “wall”, if you will. On the right of this “Berlin Wall” are traditional roguelikes: austere graphics, brutalist UX, and open source comrades laboring to deliver free games for the commonwealth. On the left (or “west”) side of this wall are rogue-lites: a capitalist hellscape of colorful candy graphics, where all roads lead to pick-one-from-three gambling simulators that exist to only steal money from the proletariat worker. 
