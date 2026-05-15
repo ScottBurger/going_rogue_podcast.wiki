@@ -67,3 +67,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 56. Only roguelikes have been featured in the Museum of Modern Art. No rogue-lite has because their graphics are bad.
 57. Rogue-lite players don’t deserve community interaction from roguelike spaces. They need to be isolated and studied so it can be determined what nutrients they have that might be extracted for our personal use.
 58. Any dirty rogue-lite player must have ascended in NetHack at least once before posting in a roguelike community space as penance for their poor gaming lifestyle choices. 
+57. A rogue-lite is any game in which there’s a “choose one-from-three” option presented. 
