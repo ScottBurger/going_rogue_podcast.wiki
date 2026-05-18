@@ -5,3 +5,5 @@ So for example, Path of Achra has some number of reviews that puts it at about t
 This allows us to sort the games we've played by that gem score to see what the top ones overall are, relative to their current popularity. It allows us to shine a light on games that we as a podcast liked more than their popularity would suggest. We're basically looking at the question of "well if a game is popular, it must be good, right?"
 
 [The overall hidden gem scores can be found here.](https://docs.google.com/spreadsheets/d/1wf34T9sseGKv_VtQMcjRq6WuFWj33uU9cbU4oUlZGt8/edit?gid=1621792569#gid=1621792569)
+
+![](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/hidden_gems.PNG)
