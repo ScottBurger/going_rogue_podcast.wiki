@@ -6,7 +6,7 @@
 
 ![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/ufo3.PNG)
 
-Here at GROGPOD Industries, we play a roguelike game for two weeks, talk about it, and slap some ratings number on it to attempt to quantify how we feel about it.
+Here at GROGPOD Industries, we play a roguelike game for two weeks, talk about it, and slap some ratings number on it to attempt to quantify how we feel about it. Those numbers help to balance out the games when we recap the season at the end of the year. The games that we come back to should be ones the four of us generally agree on are good and creates the best and most balanced bracket for us to put games head-to-head. Otherwise it would be filled with one-and-done first round bounces that we spend 2 seconds on and move on to the games we all want to talk about anyway.
 
 To what end, you say? Well since we're not professional games journalists and don't get paid to do this podcast, it's more of a book club experience of "what did we think about this?" The ratings numbers give us a way to see how each of the 4 hosts of the podcast wildly differ in what we find fun, what we agree or disagree on amongst ourselves, and help to shape the [text](https://grogpod.zone/rankings/) of games we've ranked thus far.
 
@@ -95,6 +95,8 @@ Are they the highest rated games on our list? Not always, in fact maybe never du
 
 In the end, none of these scores are going to make or break someone's game from selling a gajillion copies. Nor do we have enough clout to sink popular games. 
 
-## Your Outrage Fuels Our Growth
+## Is Only A Podcast. Why You Heff To Be Mad?
 
-We're not intending to make you mad by rating game ABC a 6/10, but every instance you spend commenting and making reaction videos to our overall score just fuels the algorithm more.
+Look, I get that you wanted your favorite game that you've put 675 hours into to be recognized as a 10/10 on a roguelike podcast. But what if someone didn't have fun playing it? I mean, I experience it all the time when I propose a game to my co-hosts and it drops like a led balloon. It's like that meme of the person saying "hey check out this cool show", watching your friend's reaction the whole time and they're blank faced and struggling to not pull out their phone and look at Simpsons memes the whole time. 
+
+Just because you like something and someone else didn't doesn't invalidate your fandom of it (I say to myself as I look at our collective Cube Chaos rankings). If you think the podcast did a bad or unfaithful job of reviewing a game, you're probably right. But we aren't going to blow smoke up our own ass to avoid telling others how we felt if we didn't like it. 
