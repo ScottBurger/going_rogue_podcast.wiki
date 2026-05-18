@@ -99,7 +99,7 @@ In the end, none of these scores are going to make or break someone's game from 
 
 ## Is Only A Podcast. Why You Heff To Be Mad?
 
-![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/stupid.PNG)
+![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/stupid.png)
 
 Look, I get that you wanted your favorite game that you've put 675 hours into to be recognized as a 10/10 on a roguelike podcast. But what if someone didn't have fun playing it? I mean, I experience it all the time when I propose a game to my co-hosts and it drops like a led balloon. It's like that meme of the person saying "hey check out this cool show", watching your friend's reaction the whole time and they're blank faced and struggling to not pull out their phone and look at Simpsons memes the whole time. 
 
