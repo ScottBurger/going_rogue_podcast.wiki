@@ -6,14 +6,11 @@
 
 ![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/ufo3.PNG)
 
+Here at GROGPOD Industries, we play a roguelike game for two weeks, talk about it, and slap some ratings number on it to attempt to quantify how we feel about it.
 
-## Rankings, Games Journalism, and Data
+To what end, you say? Well since we're not professional games journalists and don't get paid to do this podcast, it's more of a book club experience of "what did we think about this?" The ratings numbers give us a way to see how each of the 4 hosts of the podcast wildly differ in what we find fun, what we agree or disagree on amongst ourselves, and help to shape the [text](https://grogpod.zone/rankings/) of games we've ranked thus far.
 
-You see it all over IGN, Gamespot, Metacritic, etc. A game comes out, gets a 99/100, best game ever ratings, and is...okay? Similarly: games coming out that are objectively okay, not revolutionary, getting a 75/100 or an 80% and people losing their minds about the scores. The likely culprit here is that games journalism has devolved into using [Net Promoter Scores](https://en.wikipedia.org/wiki/Net_promoter_score)
-
-![](https://upload.wikimedia.org/wikipedia/commons/3/3c/NetPromoterScore-NPS.png)
-
-Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation. This creates a really shitty ecosystem for nuanced discussion. Games that are truly revolutionary and ground-breaking should be rare and recognized as such. If every game is a 9/10, then no game is groundbreaking. Yeah, it might be your favorite game of all time and that's okay. But then that's what your own personal ranking system is for. 
+There are many instances in which 3/4 of the hosts will like a game and have it be a wet fart for the 4th. Maybe also the reverse: one person picked a game they thought was interesting, and the rest of the panel shits all over it. Some of those experiences and takeaways may resonate with how you personally felt with the game, sometimes the complete opposite, and that's okay.
 
 ## You Woldn't Be Mad If We Used Letter Tiering
 
@@ -21,7 +18,21 @@ Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation.
 
 This is what our podcast rankings would look like if we used an S-F [tier ranking](https://knowyourmeme.com/memes/tier-lists) system instead. As you can see, most games are mid and that's perfectly okay. Not every game belongs in S tier, nor should they. No one would get mad if we called their favorite game a "C-tier" roguelike. Well at least it's not D-tier or god forbid, F-tier! But as soon as you say "C=6/10" people lose their minds. The thing is, we also lose a lot of nuance with our numeric rating system if we just went by letter grouping. How do we rank games WITHIN that group? How do we pick out games that are hidden gems? 
 
-Gaming publications still rely on 10 point scoring systems in order to drive headlines and appear to be objective in their analysis. You wouldn't be wrong to think that if IGN gave a game a 9.8, it would be better under any circumstance than a game rated 9.7. Would those both be S tier? How would you compare an S+++ versus an S- game? Is S tier just grade-washing of A tier?
+Gaming publications still rely on 10 point scoring systems in order to drive headlines and appear to be objective in their analysis. You wouldn't be wrong to think that if IGN gave a game a 9.8, it would be better under any circumstance than a game rated 9.7. Would those both be S tier? How would you compare an S+++ versus an S- game? Is S tier just grade-washing of A tier? What if we just used a tier system of S+++++, S++++, S+++, S++, S+, S. Everyone's feelings would be protected, but nothing useful would come out of the data.
+
+![](https://frinkiac.com/img/S10E07/665623.jpg)
+
+
+
+## Rankings, Games Journalism, and Data
+
+You see it all over IGN, Gamespot, Metacritic, etc. A game comes out, gets a 99/100, best game ever ratings, and is...fine? Not groundbreaking in any sense? Similarly: games coming out that are objectively okay, not revolutionary, getting a 75/100 or an 80% and people losing their minds about the scores. The likely culprit here is that games journalism has devolved into using [Net Promoter Scores](https://en.wikipedia.org/wiki/Net_promoter_score)
+
+![](https://upload.wikimedia.org/wikipedia/commons/3/3c/NetPromoterScore-NPS.png)
+
+Basically: anything under a 7 is bad, 8 is passing, and 9-10 is the expectation. This creates a really shitty ecosystem for nuanced discussion. Games that are truly revolutionary and ground-breaking should be rare and recognized as such. If every game is a 9/10, then no game is groundbreaking. Yeah, it might be your favorite game of all time and that's okay. But then that's what your own personal ranking system is for. 
+
+
 
 ## Podcast Rankings
 
