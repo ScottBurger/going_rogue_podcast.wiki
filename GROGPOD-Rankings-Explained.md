@@ -65,7 +65,7 @@ An important point to note is that a lot of the games we cover do have a nonzero
 
 ## No One Is Paying Us
 
-Look, we aren't professional game journalists. We aren't even popular enough to be clickbait youtubers with shitty takes to farm for views. Think of this more as a book club. Are you really going to blow your wig off because Betty and Gable's old lady book reviews down the street gave Infinite Jest a 6/10? Is that a productive use of your rage? Sometimes we only have 2 weeks to review a game in which people can spend 10,000 hours mastering. We're also adults (most of the time) that have to like pay bills and shit, so sometimes we can't spend 50 hours a week playing a game for a podcast no one is paying us to do just to have internet strangers yell at us in the youtube comment section. 
+Look, we aren't professional game journalists. We aren't even popular enough to be clickbait youtubers with shitty takes to farm for ad dollars so we can sell the brand to some private equity firm in 5 years. Think of this more as a book club. Are you really going to blow your wig off because Betty and Gable's old lady book reviews down the street gave Infinite Jest a 6/10? Is that a productive use of your rage? Sometimes we only have 2 weeks to review a game in which people can spend 10,000 hours mastering. We're also adults (most of the time) that have to like pay bills and shit, so sometimes we can't spend 50 hours a week playing a game for a podcast no one is paying us to do just to have internet strangers yell at us in the youtube comment section. 
 
 There's also an engagement trap here that no one talks about. Where do you want us to fall on this chart to make you happy with the bad rating we gave a game?
 
