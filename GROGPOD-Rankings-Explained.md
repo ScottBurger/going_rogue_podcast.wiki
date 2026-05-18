@@ -1,5 +1,7 @@
 # Whose Number Is It Anyway?
 
+A question I posed to the UFO 50 discord before our episode on it:
+
 ![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/ufo1.PNG)
 
 ![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/ufo2.PNG)
