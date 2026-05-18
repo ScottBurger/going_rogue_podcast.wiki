@@ -6,7 +6,7 @@
 
 ![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/ufo3.PNG)
 
-Here at GROGPOD Industries, we play a roguelike game for two weeks, talk about it, and slap some ratings number on it to attempt to quantify how we feel about it. Those numbers help to balance out the games when we recap the season at the end of the year. The games that we come back to should be ones the four of us generally agree on are good and creates the best and most balanced bracket for us to put games head-to-head. Otherwise it would be filled with one-and-done first round bounces that we spend 2 seconds on and move on to the games we all want to talk about anyway.
+Here at GROGPOD Industries, we play a roguelike game for two weeks, talk about it, and slap some ratings number on it to attempt to quantify how we feel about it. Those numbers help to balance out the games when we [recap the season at the end of the year.](https://grogpod.zone/tags/#omegabowl) The games that we come back to should be ones the four of us generally agree on are good and creates the best and most balanced bracket for us to put games head-to-head. Otherwise it would be filled with one-and-done first round bounces that we spend 2 seconds on and move on to the games we all want to talk about anyway.
 
 To what end, you say? Well since we're not professional games journalists and don't get paid to do this podcast, it's more of a book club experience of "what did we think about this?" The ratings numbers give us a way to see how each of the 4 hosts of the podcast wildly differ in what we find fun, what we agree or disagree on amongst ourselves, and help to shape the [text](https://grogpod.zone/rankings/) of games we've ranked thus far.
 
