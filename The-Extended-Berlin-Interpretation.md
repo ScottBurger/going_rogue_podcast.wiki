@@ -72,3 +72,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 59. Rouge-Souls-Vania (RSV) is a highly contagious virus that takes hold of the brain and tries to convince its host that the three gaming genres can exist as a singular entity. These games fall under the rogue-lite category generally because they might be popular or marketable in some contexts.
 60. Any developer born after 1983 can't optimize. All they know is realism, subdivide they mesh, rush, add battlepass, eat hot chip, recommend high specs, and lie.
 61. Roguelikes are the Linux (FOSS, terminal based, good) of videogames. Rogue-lites are the Microsoft Windows (commercial, GUI-based, bad) of videogames.
+63. The IBM AS/400 is a retail roguelike.
