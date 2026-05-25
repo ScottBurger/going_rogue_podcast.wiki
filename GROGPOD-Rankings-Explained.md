@@ -121,3 +121,9 @@ In the end, none of these scores are going to make or break someone's game from 
 Look, I get that you wanted your favorite game that you've put 675 hours into to be recognized as a 10/10 on a roguelike podcast. But what if someone didn't have fun playing it? I mean, I experience it all the time when I propose a game to my co-hosts and it drops like a led balloon. It's like that meme of the person saying "hey check out this cool show", watching your friend's reaction the whole time and they're blank faced and struggling to not pull out their phone and look at Simpsons memes the whole time. 
 
 Just because you like something and someone else didn't doesn't invalidate your fandom of it (I say to myself as I look at our collective Cube Chaos rankings). If you think the podcast did a bad or unfaithful job of reviewing a game, you're probably right. But we aren't going to blow smoke up our own ass to avoid telling others how we felt if we didn't like it. 
+
+## GROGPOD Isn't Popular Enough To Make You Truly Mad
+
+Look, this podcast only has like 10 active listeners to it anyway. If someone on our podcast says "this game stinks", do you really think it's going to carry as much weight as someone who regularly gets 1M+ views on their youtube video who says the same thing? Or the opposite? [There's 50+ youtubers out there who have more visibility than we do.](https://www.reddit.com/r/roguelites/comments/1fbax0i/who_are_your_goto_youtubers_and_streamers_to/) So why is the GROGPOD raked over the coals for not liking a game when anyone else on the interwebs that has 10-100x as much clout as we do may have a similar opinion? 
+
+If you need a place to be an echo chamber, there are communities and spaces for that. If you want a place in which opinions might differ from yours and to have your biases challenged, then the GROGPOD might be right for you.
