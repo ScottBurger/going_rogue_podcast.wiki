@@ -92,7 +92,15 @@ For bigger games that DO have a "rogue hump" to them, we do try and have at leas
 
 ## Movie Critic Analogues
 
-Will is the [Rex Reed](https://en.wikipedia.org/wiki/Rex_Reed) of our podcast, if that helps with gauging how you should evaluate his opinions.
+Scott - Gene Siskel / Roger Ebert
+
+Colin - Roger Ebert / Gene Siskel
+
+Will - [Rex Reed](https://en.wikipedia.org/wiki/Rex_Reed)
+
+Andrew - [Gene Shalit](https://en.wikipedia.org/wiki/Gene_Shalit)
+
+
 
 ## Why the Scores Don't Matter*
 
