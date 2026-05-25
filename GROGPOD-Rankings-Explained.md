@@ -92,9 +92,9 @@ For bigger games that DO have a "rogue hump" to them, we do try and have at leas
 
 ## Movie Critic Analogues
 
-Scott - Gene Siskel / Roger Ebert
+Scott - [Gene Siskel / Roger Ebert](https://en.wikipedia.org/wiki/Siskel_and_Ebert)
 
-Colin - Roger Ebert / Gene Siskel
+Colin - [Roger Ebert / Gene Siskel](https://en.wikipedia.org/wiki/Siskel_and_Ebert)
 
 Will - [Rex Reed](https://en.wikipedia.org/wiki/Rex_Reed)
 
