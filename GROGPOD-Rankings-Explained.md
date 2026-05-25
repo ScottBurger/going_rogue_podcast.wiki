@@ -63,9 +63,15 @@ Gamedev is hard work. A lot harder than any of our day jobs here on the pod. Esp
 An important point to note is that a lot of the games we cover do have a nonzero price point as well. That matters in terms of consumer critique. If I'm paying for something, I should have some right to express my opinion on it, even if it is some niche $10 indie game that 20 people have every played total. 
 
 
-## No One Is Paying Us
+## "Imperfection Needs No Improvement"
 
 Look, we aren't professional game journalists. We aren't even popular enough to be clickbait youtubers with shitty takes to farm for ad dollars so we can sell the brand to some private equity firm in 5 years. Think of this more as a book club. Are you really going to blow your wig off because Betty and Gable's old lady book reviews down the street gave Infinite Jest a 6/10? Is that a productive use of your rage? Sometimes we only have 2 weeks to review a game in which people can spend 10,000 hours mastering. We're also adults (most of the time) that have to like pay bills and shit, so sometimes we can't spend 50 hours a week playing a game for a podcast no one is paying us to do just to have internet strangers yell at us in the youtube comment section. 
+
+Related, when [podcasts go commercial and start taking money for things, they well smooth out the spikeyness of their originality in order to not upset that income stream](https://old.reddit.com/r/podcasting/comments/1tmgfyo/i_think_some_podcasts_become_less_interesting_the/). We aren't popular enough here to bring in money anyway, so there's no real reason for us to smooth out our criticism of a game to appease donors.
+
+People seldomly complain about how one cohost will have a "bad faith" take on a game, and they're likely right. Some game podcasts or youtubers or whoever sound like they're walking on broken glass to avoid criticizing a game. If one of the podcast co-hosts didn't vibe with something, that's on them, not on the listener who put 600 hours into said game.
+
+
 
 There's also an engagement trap here that no one talks about. Where do you want us to fall on this chart to make you happy with the bad rating we gave a game?
 
@@ -84,6 +90,9 @@ There's also an engagement trap here that no one talks about. Where do you want 
 
 For bigger games that DO have a "rogue hump" to them, we do try and have at least one person on the podcast beat it and play the expert role telling others why they're wrong. In other cases, bringing in a guest who can tell us why we're wrong. But the end result is that someone out there isn't going to like how we rated a game for whatever reason and there's no way to assuage that person of their opinion. GROGPOD BAD AND YOU SHOULD FEEL BAD.
 
+## Movie Critic Analogues
+
+Will is the [Rex Reed](https://en.wikipedia.org/wiki/Rex_Reed) of our podcast, if that helps with gauging how you should evaluate his opinions.
 
 ## Why the Scores Don't Matter*
 
