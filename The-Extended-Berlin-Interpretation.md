@@ -75,3 +75,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 63. The IBM AS/400 is a retail roguelike.
 64. The false god that is "rogue-lite" has to be written with a hyphen to separate the corrupting influence of the "-lite" from the benevolent life giving force of the "rogue". Roguelike is not hyphenated because of its inherently holier nature being the first iteration of the genre.
 65. Roguelike-likes are not a thing.
+66. Dredmor gud. 
