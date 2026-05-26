@@ -6,12 +6,12 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 
 # The Rules of Roguelikes
 
-0. The game must feature grid-based, turn-based, Western fantasy style hack-and-slash combat driven from keyboard-only inputs in a non-modal manner in a procedurally generated world complete with emergent gameplay, resource management, exploration, a single player character, monsters being similar to the player character, tactical challenge, ASCII, dungeons, and numbers. If any one of these items is not present, the game is automatically a roguelite.
+0. The game must feature grid-based, turn-based, Western fantasy style hack-and-slash combat driven from keyboard-only inputs in a non-modal manner in a procedurally generated world complete with emergent gameplay, resource management, exploration, a single player character, monsters being similar to the player character, tactical challenge, ASCII, dungeons, and numbers. If any one of these items is not present, the game is automatically a rogue-lite.
 1. The game must be easily confused for NetHack from across a room of minimum 10 feet.
 2. Roguelikes are good. Rogue-lites are bad.
 3. It must have a unique keybind for every action in the game. A minimum of 75 button inputs at least.
 4. There has to be a lengthy character creation sequence in which you determine the color of the character's eyes and their star sign, both of which are never referenced again in actual gameplay.
-4. Failure to abide by any of these rules automatically makes the game a 'roguelite'.
+4. Failure to abide by any of these rules automatically makes the game a 'rogue-lite'.
 5. The game must take at least 5 times as long to learn how to play than to die in it.
 6. It cannot, under any circumstances, be visually appealing.
 7. There must be at least 7 different enemy types that all share the same ascii character that can be encountered at any moment.
@@ -25,7 +25,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 15. Making the game longer automatically makes it better.
 16. The game can be easily confused for The Matrix code from across a room of minimum 7 feet.
 17. Dungeons of Dredmor must be acknowledged as the first good roguelike game somewhere.
-18. If the game is popular, it is by definition a 'roguelite'.
+18. If the game is popular, it is by definition a 'rogue-lite'.
 19. There must be an Angband fork of it for the game to be considered a true roguelike.
 20. The game must be developed in the roguelike region of France.
 21. If the game can be confused for regex syntax, it qualifies as a roguelike.
@@ -59,7 +59,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 48. The game’s source code must be available and able to be compiled on Linux, otherwise it’s a rogue-lite. 
 49. Mystery Dungeon games are traditional roguelikes with gooning.
 50. SQLite is bad. SQLike is good. 
-51. All roguelite enjoyers are unserious clowns. All pure blooded, glorious roguelike playing master race enthusiasts have long since evolved away from a vestigial sense of humor.
+51. All rogue-lite enjoyers are unserious clowns. All pure blooded, glorious roguelike playing master race enthusiasts have long since evolved away from a vestigial sense of humor.
 52. Rogue-lite players are the guy in that meme from Mad Men saying "I feel bad for you", whereas roguelike players are the alpha chad Don Draper replying "I don't think about you at all"
 53. NetHack is an Angband-lite
 54. People who enjoy rogue-lites are not allowed to enjoy roguelikes and vice versa. 
@@ -73,3 +73,5 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 60. Any developer born after 1983 can't optimize. All they know is realism, subdivide they mesh, rush, add battlepass, eat hot chip, recommend high specs, and lie.
 61. Roguelikes are the Linux (FOSS, terminal based, good) of videogames. Rogue-lites are the Microsoft Windows (commercial, GUI-based, bad) of videogames.
 63. The IBM AS/400 is a retail roguelike.
+64. The false god that is "rogue-lite" has to be written with a hyphen to separate the corrupting influence of the "-lite" from the benevolent life giving force of the "rogue". Roguelike is not hyphenated because of its inherently holier nature being the first iteration of the genre.
+65. Roguelike-likes are not a thing.
