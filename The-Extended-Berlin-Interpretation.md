@@ -77,3 +77,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 65. Roguelike-likes are not a thing.
 66. Dredmor gud. 
 67. Roguelikes can only be enjoyed by computer science majors. Rogue-lites are intended for humanities majors only.
+68. Roguelikes have a strict definition whereas rogue-lites have none other than “not a roguelike”. Examples of this include Hollow Knight, Forza Horizon 6, and Mass Effect. 
