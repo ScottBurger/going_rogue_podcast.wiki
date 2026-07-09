@@ -80,3 +80,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 68. Roguelikes have a strict definition whereas rogue-lites have none other than “not a roguelike”. Examples of this include Hollow Knight, Forza Horizon 6, and Mass Effect. 
 69. Roguelikes are vim (good). Rogue-lites are Microsoft Word (bad).
 70. If your character isn't represented by a @ your game is technically a Visual Novel
+71. American rules "football" is the rogue-lite of the real Fútbol, which is a traditional Footlike.
