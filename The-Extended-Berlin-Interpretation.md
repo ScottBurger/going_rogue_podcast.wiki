@@ -81,3 +81,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 69. Roguelikes are vim (good). Rogue-lites are Microsoft Word (bad).
 70. If your character isn't represented by a @ your game is technically a Visual Novel
 71. American rules "football" is the rogue-lite of the real Fútbol, which is a traditional Footlike.
+72. If you're looking at the screen more than 20% of the time it's a Diablite, not a Diablike.
