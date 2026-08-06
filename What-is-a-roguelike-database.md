@@ -89,6 +89,8 @@ The special episode that we recorded for the [podcast on the topic can be found 
 ## 2009 
 * [The Escapist - Infinite Caves, Infinite Stories](https://web.archive.org/web/20250219133148/https://www.escapistmagazine.com/infinite-caves-infinite-stories/)
 
+* [Brian Walker - Lessons from the original Rogue](https://groups.google.com/g/rec.games.roguelike.development/c/xEICB75s6iE)
+
 
 ## 2008
 * [Rogue Basin - Berlin Interpretation](https://www.roguebasin.com/index.php/Berlin_Interpretation)
