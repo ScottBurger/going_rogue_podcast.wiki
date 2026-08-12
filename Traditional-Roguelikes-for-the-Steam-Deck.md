@@ -7,13 +7,19 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 
 # Best In Class Trad RLs on the Steam Deck
+* __Alchemist’s Alcove__
+
 * __Armoured Commander II__ 
+
+* __Babel of Ystilia__
 
 * __Caves of Qud__ - Best in class gamepad support for a traditional roguelike. Just a phenomenal amount of effort and polish makes this better to play with a gamepad than K+M in my opinion.
 
 * __Invisible, Inc.__ 
 
 * __Golden Krone Hotel__ 
+
+* __House of Necrosis__
 
 * __Jupiter Hell__ 
 
