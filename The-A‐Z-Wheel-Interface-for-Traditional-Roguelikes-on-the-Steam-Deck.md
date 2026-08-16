@@ -3,3 +3,22 @@ Because I play so many traditional roguelikes and inadvertently try to square-pe
 I think I came to a solution after getting DCSS fully functional on the Steam Deck. The major solution factor here are radial menu wheels: not as fast and fluid as pure keyboard input, but good enough for playing short bursts of traditional roguelikes via a controller interface.
 
 In theory, this layout can translate easily to most keyboard-first traditional roguelikes, but your mileage may vary depending on how many ALT+SHIFT+CTRL+ETC simultaneous button inputs you need in order to equip a glove on your left hand. 
+
+The overall design is something like this:
+
+* A, B, X, Y - most commonly used buttons for the game (inventory, spacebar, etc)
+* D-Pad - up, down, left, right arrow keys
+* R2, L2 - left click and right click respectively
+* R1, L1 - shift key and ctrl key respectively
+* Right track pad - mouse control
+* Left track pad - wheel menu
+ 
+Because tradRLs have a fetish of using every singly button on the keyboard, we can map most, if not all of these to the left track pad using action sets. Action sets change the gamepad layout on button press. So in our case, keep all the buttons the same, but swap the left radial menu from (a-m) to (n-z) as needed.
+
+The left radial menu then can be swapped between:
+1. a-m
+2. n-z
+3. symbols (/'-= bksp , .;`[]\)
+4. Numbers (1234567890 from across the top of the keyboard)
+
+
