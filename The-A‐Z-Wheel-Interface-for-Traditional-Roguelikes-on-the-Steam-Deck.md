@@ -4,6 +4,8 @@ I think I came to a solution after getting DCSS fully functional on the Steam De
 
 In theory, this layout can translate easily to most keyboard-first traditional roguelikes, but your mileage may vary depending on how many ALT+SHIFT+CTRL+ETC simultaneous button inputs you need in order to equip a glove on your left hand. 
 
+![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/dcss_deck.JPG)
+
 The overall design is something like this:
 
 * A, B, X, Y - most commonly used buttons for the game (inventory, spacebar, etc)
