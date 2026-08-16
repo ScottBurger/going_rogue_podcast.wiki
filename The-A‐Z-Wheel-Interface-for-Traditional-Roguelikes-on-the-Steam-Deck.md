@@ -14,6 +14,8 @@ The overall design is something like this:
 * R1, L1 - shift key and ctrl key respectively
 * Right track pad - mouse control
 * Left track pad - wheel menu
+
+![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/radial.JPG)
  
 Because tradRLs have a fetish of using every singly button on the keyboard, we can map most, if not all of these to the left track pad using action sets. Action sets change the gamepad layout on button press. So in our case, keep all the buttons the same, but swap the left radial menu from (a-m) to (n-z) as needed.
 
@@ -22,5 +24,7 @@ The left radial menu then can be swapped between:
 2. n-z
 3. symbols (/'-= bksp , .;`[]\)
 4. Numbers (1234567890 from across the top of the keyboard)
+
+![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/action_sets.JPG)
 
 
