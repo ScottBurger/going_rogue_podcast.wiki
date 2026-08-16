@@ -1,4 +1,4 @@
-Because I play so many traditional roguelikes and inadvertently try to square-peg-round-hole them onto my main gaming platform of choice these days (Steam Deck), there's often the problem of "how do I map an entire keyboard work of commands to a controller interface?"
+Because I play so many traditional roguelikes ([sometimes for the podcast](https://grogpod.zone/tags/#traditional%20roguelike)) and inadvertently try to square-peg-round-hole them onto my main gaming platform of choice these days (Steam Deck), there's often the problem of "how do I map an entire keyboard work of commands to a controller interface?"
 
 I think I came to a solution after getting DCSS fully functional on the Steam Deck. The major solution factor here are radial menu wheels: not as fast and fluid as pure keyboard input, but good enough for playing short bursts of traditional roguelikes via a controller interface.
 
