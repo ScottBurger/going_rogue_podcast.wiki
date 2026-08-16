@@ -15,6 +15,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Caves of Qud__ - Best in class gamepad support for a traditional roguelike. Just a phenomenal amount of effort and polish makes this better to play with a gamepad than K+M in my opinion.
 
+* __DA_RL__
+
 * __Invisible, Inc.__ 
 
 * __Golden Krone Hotel__ 
@@ -30,6 +32,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 * __Lost In Prayer__
 
 * __Moonring__ 
+
+* __Monster Lily__
 
 * __Rogue-FP__ - Native controller support, if a little janky.
 
