@@ -28,3 +28,6 @@ The left radial menu then can be swapped between:
 ![alt](https://github.com/ScottBurger/going_rogue_podcast/blob/master/assets/img/action_sets.JPG)
 
 
+Pressing the R4 (or mapped elsewhere) button cycles through the list of action sets to allow us to hunt for any given ASCII glyph we might need. If we need it capitalized, then holding R1 and pressing the lowercase 'w' in the radial menu will enter in a 'W' into the game. Likewise if you need a '$' symbol entered, you can swap action sets to the Numbers set, hold R1 and press the '4' key to get the associated glyph.
+
+
