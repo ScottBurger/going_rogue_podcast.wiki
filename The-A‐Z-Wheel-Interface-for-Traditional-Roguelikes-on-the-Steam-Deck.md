@@ -1,4 +1,5 @@
-A link to the steam controller config can be found here: steam://controllerconfig/3083461867/3784817356
+[A link to the steam controller config can be found here](steam://controllerconfig/3083461867/37848173560)
+
 
 Because I play so many traditional roguelikes ([sometimes for the podcast](https://grogpod.zone/tags/#traditional%20roguelike)) and inadvertently try to square-peg-round-hole them onto my main gaming platform of choice these days (Steam Deck), there's often the problem of "how do I map an entire keyboard work of commands to a controller interface?"
 
