@@ -56,7 +56,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 45. True roguelikes must have a custom engine for their game only. If the game uses a game engine like Unity or GameMaker, it is automatically a rogue-lite. 
 46. All true roguelikes must be written in C, but C++ will suffice in an emergency. 
 47. Discussion about the roguelike genre must be in a turn-based manner. If the discussion is happening in real-time, then it's a roguelike discussion-lite.
-48. The game’s source code must be available and able to be compiled on Linux, otherwise it’s a rogue-lite. 
+48. The game’s source code must be available and able to be compiled on NetBSD (or Linux in an emergency) otherwise it’s a rogue-lite. 
 49. Mystery Dungeon games are traditional roguelikes with gooning.
 50. SQLite is bad. SQLike is good. 
 51. All rogue-lite enjoyers are unserious clowns. All pure blooded, glorious roguelike playing master race enthusiasts have long since evolved away from a vestigial sense of humor.
