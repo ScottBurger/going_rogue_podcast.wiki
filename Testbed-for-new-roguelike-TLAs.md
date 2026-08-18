@@ -10,6 +10,10 @@ PDL (procedural death labyrinths)
 - Death:
 - Labyrinth: implies some kind of dungeon or maze like navigation is required as part of an exploration-heavy gameplay design
 
+PDD (procdeath dungeon)
+- Procedural 
+- Permadeath
+- Dungeon: specifically navigating some hostile PVE maze 
 
 
 ## Blank-like games
