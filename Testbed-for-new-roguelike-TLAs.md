@@ -16,6 +16,10 @@ PDD (procdeath dungeon)
 - Dungeon: specifically navigating some hostile PVE maze 
 
 
+PRPG (permadeath RPG)
+- Permadeath focus
+- RPG lineage and expectations 
+
 ## Blank-like games
 
 Hades-like. Isaac-like. Balatro-like. These are just marketing terms and borderline gimmicks that don’t really tell you what’s unique about a game. For the most part those monikers serve the function of “if you liked Blank, you’ll like this game”.
