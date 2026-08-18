@@ -82,3 +82,5 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 70. If your character isn't represented by a @ your game is technically a Visual Novel
 71. American rules "football" is the rogue-lite of the real Fútbol, which is a traditional Footlike.
 72. If you're looking at the screen more than 20% of the time it's a Diablite, not a Diablike.
+73. If enough rogue-lites are banished from the true proper kingdom of Roguelikes, all order in the world will be restored and finally the creator of Roguelikes, John Rogue, will take notice of our efforts and anoint us the new lords of videogame genre definitions. 
+74. Complaining about roguelike definitions is not gatekeeping. We are simply maintaining a metal (or wooden in some residential cases) barrier that is used to separate borders or boundaries to keep out undesirable trespassers. 
