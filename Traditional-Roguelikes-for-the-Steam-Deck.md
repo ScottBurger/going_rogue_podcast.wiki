@@ -17,6 +17,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __DA_RL__
 
+* __Deadzoned: A Credits Bounty__
+
 * __Invisible, Inc.__ 
 
 * __Golden Krone Hotel__ 
