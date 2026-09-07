@@ -47,6 +47,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Terminus: Zombie Survivors__ 
 
+* __UFO 50: Bug Hunter__
+
 * __WazHack__ 
 
 # WASD with Mouse Trackpad
