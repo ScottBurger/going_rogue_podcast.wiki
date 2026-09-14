@@ -85,3 +85,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 73. If enough rogue-lites are banished from the true proper kingdom of Roguelikes, all order in the world will be restored and finally the creator of Roguelikes, John Rogue, will take notice of our efforts and anoint us the new lords of videogame genre definitions. 
 74. Complaining about roguelike definitions is not gatekeeping. We are simply maintaining a metal (or wooden in some residential cases) barrier that is used to separate borders or boundaries to keep out undesirable trespassers. 
 75. Whatever it is, the book version is better. 
+76. Accessibility is the enemy of any true, proper Roguelike. 
