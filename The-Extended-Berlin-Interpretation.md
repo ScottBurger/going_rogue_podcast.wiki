@@ -77,7 +77,7 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 65. Roguelike-likes are not a thing.
 66. Dredmor gud. 
 67. Roguelikes can only be enjoyed by computer science majors. Rogue-lites are intended for humanities majors only.
-68. Roguelikes have a strict definition whereas rogue-lites have none other than “not a roguelike”. Examples of this include Hollow Knight, Forza Horizon 6, and Mass Effect. 
+68. Roguelikes have a strict definition whereas rogue-lites have none other than “not a roguelike”. As a result, this means rogue-lites include Hollow Knight, Forza Horizon 6, Boggle, and Mass Effect. 
 69. Roguelikes are vim (good). Rogue-lites are Microsoft Word (bad).
 70. If your character isn't represented by a @ your game is technically a Visual Novel
 71. American rules "football" is the rogue-lite of the real Fútbol, which is a traditional Footlike.
