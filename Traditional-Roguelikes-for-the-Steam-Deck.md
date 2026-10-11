@@ -8,7 +8,7 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 # Best In Class Trad RLs on the Steam Deck
 
-* __100 Rogues__ - Works great via proton and experimental. 
+* __100 Rogues__ - Works great via proton experimental. 
 
 * __Alchemist’s Alcove__
 
