@@ -123,11 +123,13 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 # Needs Some Effort
 
+These are games not designed for gamepad use, but by [using the grogpod A-Z wheel controller profile,](https://github.com/ScottBurger/going_rogue_podcast/wiki/The-A%E2%80%90Z-Wheel-Interface-for-Traditional-Roguelikes-on-the-Steam-Deck ) are surprisingly playable on the steam deck 
+
 * __Brogue__ - Download .exe, run with proton experimental. 
 
-* __Cogmind__ - Custom gamepad link here: __steam://controllerconfig/722730/3511440881__ Arrow keys mapped to D-Pad, mouse to do most stuff. A-Z keys mapped to left trackpad, switch via R4 button from A-M and N-Z.
+* __Cogmind__ 
 
-* __Dungeon Crawl Stone Soup__ - Load .exe as a non-steam game and run in proton. Tab-O your way to victory
+* __Dungeon Crawl Stone Soup__ - DCSS does have a native Linux port, but it’s easier to just download the windows binary, add as a non-Steam game and run via proton experimental. 
 
 * __Sword of the Stars: The Pit__ - [This one took a lot of tooling to get working](https://steamcommunity.com/sharedfiles/filedetails/?id=2860315755), but when it finally did, it ran with 0 issue.
 
