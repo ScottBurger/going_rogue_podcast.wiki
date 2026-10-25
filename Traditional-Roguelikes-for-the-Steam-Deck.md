@@ -34,6 +34,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
     * __DoomRL__ - Great controller support via the [total conversion backport mod for Jupiter Hell Classic](https://steamcommunity.com/sharedfiles/filedetails/?id=3546191026)
 
+* __Lost Flame__
+
 * __Lost In Prayer__
 
 * __Moonring__ 
