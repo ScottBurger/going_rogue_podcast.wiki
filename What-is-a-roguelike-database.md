@@ -11,6 +11,7 @@ The special episode that we recorded for the [podcast on the topic can be found 
 * [MandaloreGaming - Rogue Review](https://www.youtube.com/watch?v=JkyIlKnMErM)
 * [TheCrawl - The 7 levels of Dungeon Crawlers](https://youtu.be/52rUw9oL890)
 * [Brogue wiki - Roguelikes and Roguelites](https://brogue.wiki/mw/index.php/Roguelikes_and_roguelites)
+* [dopey - Can Traditional Roguelikes Be Mainstream?](https://www.youtube.com/watch?v=EHsmAVotQ68)
 
 ## 2025
 * [Design Doc - Roguelikes Are Getting Weird](https://www.youtube.com/watch?v=_xYSQe9oq6c) 
