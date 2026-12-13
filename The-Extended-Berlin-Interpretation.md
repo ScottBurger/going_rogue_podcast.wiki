@@ -97,3 +97,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 85. Roguelike plays are NOT TRIGGERED by rogue-lite fans and their bad opinions!!!
 86. The graphical user interface was a mistake.
 87. Diablo is a FrogComposband-lite.
+88. ncurses is the only legitimate Roguelike development game engine. All other game engines are for rogue-lites and are inherently inferior.
