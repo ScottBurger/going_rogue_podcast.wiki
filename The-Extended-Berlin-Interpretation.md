@@ -94,3 +94,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 82. rogue-lite is when easier 3 choices factory
 83. Only Roguelike players know what proper game definitions are. rogue-lite fans don't understand what Roguelikes are and can't even define rogue-lite to begin with.
 84. rogue-lite isn't even a thing.
+85. Roguelike plays are NOT TRIGGERED by rogue-lite fans and their bad opinions!!!
