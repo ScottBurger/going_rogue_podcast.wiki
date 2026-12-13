@@ -96,3 +96,4 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 84. rogue-lite isn't even a thing.
 85. Roguelike plays are NOT TRIGGERED by rogue-lite fans and their bad opinions!!!
 86. The graphical user interface was a mistake.
+87. Diablo is a FrogComposband-lite.
