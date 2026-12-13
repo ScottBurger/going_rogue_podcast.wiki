@@ -91,3 +91,6 @@ https://memory-alpha.fandom.com/wiki/Rules_of_Acquisition
 79. To be a true Roguelike fan, you must find any game that uses the genre tag improperly, no matter how niche, and post it to a true Roguelike fan forum in order to stoke consternation. True Roguelike fans revel in the misuse of the genre and will afford every opportunity to commiserate at the death of the category’s definition as it once stood in 1999. 
 80. The first thing you should find when searching “Roguelike” on YouTube should be ADOM or FrogComPosBand. Any other game that shows up actively hurts the True Roguelike community by diluting out valuable conversation on those games. 
 81. The computer mouse was a mistake
+82. rogue-lite is when easier 3 choices factory
+83. Only Roguelike players know what proper game definitions are. rogue-lite fans don't understand what Roguelikes are and can't even define rogue-lite to begin with.
+84. rogue-lite isn't even a thing.
