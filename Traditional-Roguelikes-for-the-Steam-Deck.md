@@ -85,6 +85,8 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __Path of Achra__ 
 
+* __Pathos__
+
 * __Rift Wizard__ - Works great once you set it to boot into windowed mode and requires the use of proton experimental.
 
 * __Rogue Fable III__ 
