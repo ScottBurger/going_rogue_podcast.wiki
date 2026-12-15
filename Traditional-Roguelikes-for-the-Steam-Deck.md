@@ -105,7 +105,7 @@ Trad rogues use a LOT of keyboard input by default. So to bridge the gap to the 
 
 * __AGB Hack__ - Gameboy ROM [can be found here](https://sites.google.com/site/donnierussellii/gba-games)
 
-* __Azure Dreams__ - Works well on the DuckStation emulator. Quite a nice form factor for this game, actually.
+* __Azure Dreams__ - Orks great on any PSX emulator
 
 * __Cave Noire__ - Fun game for a Gameboy emulator
 
